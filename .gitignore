@@ -1,0 +1,13 @@
+# Personal planning & profile files (kept local, excluded from public repo)
+ground_truth_profile.md
+GSOC_2027_REALISTIC_PLAN.md
+CONTINUE_WITH_GEMINI.md
+PROFILE_STRENGTHENING_PLAYBOOK.md
+TARGET_ORGS_AND_PROGRAMS.md
+GITHUB_CLEANUP_AND_PR_CHECKLIST.md
+
+# Secrets, logs, and Python cache
+.env
+logs/
+__pycache__/
+*.pyc

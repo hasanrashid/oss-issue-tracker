@@ -1,0 +1,38 @@
+name: Daily OSS Issue Scrape
+
+on:
+  schedule:
+    - cron: "0 14 * * *" # Daily at 14:00 UTC (09:00 EST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run daily issue aggregator
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/aggregate_issues.py
+
+      - name: Commit and push updated tracker
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add issue_tracker.csv weekly_issues_digest.md docs/data.json
+          if git diff --staged --quiet; then
+            echo "No tracker changes today."
+          else
+            git commit -m "chore: daily issue tracker update ($(date -u +%Y-%m-%d))"
+            git push
+          fi
