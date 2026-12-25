@@ -129,7 +129,7 @@
 | 75 | New | AI/ML: Core ML & Data | `sktime/sktime` | Python | #12532 [BUG] weekly estimator workflows run estimators tagged tests:skip_all / tests:skip_by_name |  | 2026-12-25 | Clean & unclaimed | [Open](https://github.com/sktime/sktime/issues/12532) |
 | 75 | Available | AI/ML: Agents & LLM | `tektoncd/cli` | Go | #2861 MCP surface for tkn CLI | kind/feature | 2026-05-14 | Clean & unclaimed | [Open](https://github.com/tektoncd/cli/issues/2861) |
 
-## 4. Starter Issues (Other GSoC / LFX / OSS Repos — Learn Workflow & CI)
+## 4. Starter Issues (Curated GSoC / LFX / OSS Repos)
 
 | Score | Status | Track | Repo | Lang | Issue | Labels | Updated | Notes | Link |
 |---:|---|---|---|---|---|---|---|---|---|

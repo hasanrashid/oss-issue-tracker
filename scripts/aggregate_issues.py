@@ -335,6 +335,16 @@ query($q: String!) {
 }
 """
 
+GRAPHQL_GLOBAL_ISSUES = ISSUE_FIELDS_FRAGMENT + """
+query($q: String!) {
+  search(query: $q, type: ISSUE, first: 35) {
+    nodes {
+      ...IssueFields
+    }
+  }
+}
+"""
+
 
 def get_open_linked_pr(node: dict) -> dict | None:
     for ev in node.get("timelineItems", {}).get("nodes", []):
@@ -639,8 +649,11 @@ def build_candidate(
     status: str,
     notes: str,
     today_str: str,
+    mode_override: str | None = None,
 ) -> dict:
     score, mode, track, labels = score_issue(node, fam_cnt, repo)
+    if mode_override:
+        mode = mode_override
     lang = (node.get("repository", {}).get("primaryLanguage") or {}).get("name") or "Mixed"
     return {
         "DATE_FOUND": today_str,
@@ -658,6 +671,33 @@ def build_candidate(
         "NOTES": notes,
         "URL": node["url"],
     }
+
+
+def discover_trending_repos(token: str, known_repos: set[str], limit: int = 15) -> list[str]:
+    """Dynamically discover active GitHub repositories matching Hasan's stack."""
+    since = (dt.date.today() - dt.timedelta(days=14)).isoformat()
+    repo_queries = [
+        f"stars:>=300 archived:false pushed:>={since} language:Python (topic:machine-learning OR topic:llm OR topic:data-science OR topic:api OR topic:cli)",
+        f"stars:>=150 archived:false pushed:>={since} (mcp OR fastmcp OR \"ai agent\" OR langgraph OR rag) in:name,description,topics",
+        f"stars:>=300 archived:false pushed:>={since} (topic:observability OR topic:opentelemetry OR topic:kubernetes OR topic:sql OR topic:testing)",
+    ]
+    found: list[str] = []
+    seen = set(known_repos)
+    for rq in repo_queries:
+        try:
+            q = urllib.parse.quote(rq)
+            data = gh_get(f"https://api.github.com/search/repositories?q={q}&sort=updated&order=desc&per_page=10", token)
+            for item in data.get("items", []):
+                full_name = item.get("full_name")
+                if not full_name or full_name in seen or not item.get("has_issues", True):
+                    continue
+                seen.add(full_name)
+                found.append(full_name)
+                if len(found) >= limit:
+                    return found
+        except Exception as exc:
+            print(f"[WARN] repo discovery: {exc}")
+    return found
 
 
 def _append_issue_table(lines: list[str], heading: str, items: list[dict], include_status: bool = True) -> None:
@@ -703,9 +743,12 @@ def main() -> None:
     status_changes = refresh_existing_tracker(tracker_rows, token, today_str)
     existing_by_url = {row["URL"]: row for row in tracker_rows if row.get("URL")}
 
-    # 2. Discover new / active issues across familiar, curated, and global repos
+    # 2. Discover new / active issues across familiar, curated, trending, and global repos
     familiar = get_familiar_repos(token)
-    all_repos = list(dict.fromkeys(list(familiar.keys()) + TARGET_REPOS))
+    curated_repos = set(familiar.keys()) | set(TARGET_REPOS)
+    discovered_repos = discover_trending_repos(token, curated_repos, limit=15)
+    all_repos = list(dict.fromkeys(list(familiar.keys()) + TARGET_REPOS + discovered_repos))
+    discovered_set = set(discovered_repos)
 
     candidates = []
     for repo in all_repos:
@@ -729,27 +772,32 @@ def main() -> None:
             print(f"[WARN] {repo}: {exc}")
             continue
 
+        mode_override = "DISCOVERY (New Project)" if repo in discovered_set else None
         for node in nodes:
             if not node:
                 continue
             status, notes = analyze_issue_status(node)
             if status not in ("Available", "Takeover Candidate"):
                 continue
-            c = build_candidate(node, repo, fam_cnt, status, notes, today_str)
+            c = build_candidate(node, repo, fam_cnt, status, notes, today_str, mode_override=mode_override)
             if node["url"] in existing_by_url:
                 c["STATUS"] = existing_by_url[node["url"]].get("STATUS", c["STATUS"])
             candidates.append(c)
 
     global_queries = [
-        'is:issue is:open no:assignee label:"good first issue" sort:updated-desc',
+        'is:issue is:open no:assignee label:"good first issue" language:Python sort:updated-desc',
+        'is:issue is:open no:assignee label:"help wanted" language:Python sort:updated-desc',
+        'is:issue is:open no:assignee label:"good first issue","help wanted" language:Go sort:updated-desc',
+        'is:issue is:open no:assignee label:"good first issue","help wanted" language:TypeScript sort:updated-desc',
         'is:issue is:open no:assignee label:"first-timers-only","first-contribution","contributions welcome" sort:updated-desc',
-        'is:issue is:open no:assignee label:"good first issue","help wanted" ("fine-tuning" OR "lora" OR "rlhf" OR "training" OR "dataset" OR "eval" OR "benchmark") language:Python sort:updated-desc',
-        'is:issue is:open no:assignee label:"good first issue","help wanted" ("agent" OR "tool calling" OR "mcp" OR "rag" OR "langgraph" OR "llm") language:Python sort:updated-desc',
+        'is:issue is:open no:assignee label:"good first issue","help wanted","enhancement" ("fine-tuning" OR "lora" OR "rlhf" OR "training" OR "dataset" OR "eval" OR "benchmark") language:Python sort:updated-desc',
+        'is:issue is:open no:assignee label:"good first issue","help wanted","enhancement" ("agent" OR "tool calling" OR "mcp" OR "rag" OR "langgraph" OR "llm") language:Python sort:updated-desc',
         'is:issue is:open no:assignee label:"good first issue","help wanted","enhancement" ("mcp server" OR "fastmcp" OR "modelcontextprotocol" OR "mcp tool") sort:updated-desc',
+        'is:issue is:open no:assignee label:"bug","help wanted" ("sql" OR "api" OR "pytest" OR "cli" OR "pandas" OR "fastapi") language:Python sort:updated-desc',
     ]
     for gq in global_queries:
         try:
-            res = gh_graphql(GRAPHQL_ISSUES, {"q": gq}, token)
+            res = gh_graphql(GRAPHQL_GLOBAL_ISSUES, {"q": gq}, token)
             nodes = res.get("data", {}).get("search", {}).get("nodes", [])
         except Exception as exc:
             print(f"[WARN] global search: {exc}")
@@ -758,7 +806,7 @@ def main() -> None:
             if not node:
                 continue
             repo_info = node.get("repository") or {}
-            if repo_info.get("stargazerCount", 0) < 300:
+            if repo_info.get("stargazerCount", 0) < 200:
                 continue
             repo = repo_info.get("nameWithOwner") or ""
             if not repo or familiar.get(repo, 0) > 0:
@@ -766,7 +814,8 @@ def main() -> None:
             status, notes = analyze_issue_status(node)
             if status not in ("Available", "Takeover Candidate"):
                 continue
-            c = build_candidate(node, repo, 0, status, notes, today_str)
+            mode_override = None if repo in curated_repos else "DISCOVERY (New Project)"
+            c = build_candidate(node, repo, 0, status, notes, today_str, mode_override=mode_override)
             if node["url"] in existing_by_url:
                 c["STATUS"] = existing_by_url[node["url"]].get("STATUS", c["STATUS"])
             candidates.append(c)
@@ -813,6 +862,22 @@ def main() -> None:
         if len(starter) >= 15:
             break
 
+    # Dedicated Global Discovery bucket so new GitHub projects aren't crowded out
+    discovery = []
+    disc_repo_counts: dict[str, int] = {}
+    for c in unique:
+        if not c["MODE"].startswith("DISCOVERY"):
+            continue
+        if "change-me" in c["TITLE"].lower():
+            continue
+        cnt = disc_repo_counts.get(c["REPO"], 0)
+        if cnt >= 2:
+            continue
+        disc_repo_counts[c["REPO"]] = cnt + 1
+        discovery.append(c)
+        if len(discovery) >= 25:
+            break
+
     # Collect Takeover Candidates from both existing tracker and newly discovered issues
     takeover_map: dict[str, dict] = {}
     for row in tracker_rows:
@@ -830,7 +895,7 @@ def main() -> None:
     )[:20]
 
     # 3. Merge newly discovered curated issues into the single tracker
-    curated_unique = {c["URL"]: c for c in (level_up + ai_ml_issues + starter + takeover_candidates)}.values()
+    curated_unique = {c["URL"]: c for c in (level_up + ai_ml_issues + starter + discovery + takeover_candidates)}.values()
     new_rows = [c for c in curated_unique if c["URL"] not in existing_by_url]
     tracker_rows.extend(new_rows)
     save_tracker_rows(tracker_rows)
@@ -893,8 +958,13 @@ def main() -> None:
     )
     _append_issue_table(
         lines,
-        "## 4. Starter Issues (Other GSoC / LFX / OSS Repos — Learn Workflow & CI)",
+        "## 4. Starter Issues (Curated GSoC / LFX / OSS Repos)",
         starter,
+    )
+    _append_issue_table(
+        lines,
+        "## 5. Global Project Discovery (Dynamic GitHub-Wide Search)",
+        discovery,
     )
 
     DIGEST_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
