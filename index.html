@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OSS Issue Tracker — Daily Contribution Radar</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --surface-2: #1f242c;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --new: #2ea043;
+      --available: #3fb950;
+      --takeover: #d29922;
+      --taken: #f85149;
+      --stale: #a371f7;
+      --closed: #6e7681;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      font-weight: 650;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: right;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.1s;
+    }
+    .card:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .card.active { border-color: var(--accent); background: var(--surface-2); }
+    .card-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .card-val { font-size: 1.6rem; font-weight: 700; margin-top: 4px; }
+    .c-new { color: var(--new); }
+    .c-available { color: var(--available); }
+    .c-takeover { color: var(--takeover); }
+    .c-taken { color: var(--taken); }
+    .c-stale { color: var(--stale); }
+    .c-closed { color: var(--closed); }
+
+    .changes-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+    }
+    .changes-box summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .changes-list {
+      margin: 10px 0 0;
+      padding: 0;
+      list-style: none;
+      max-height: 240px;
+      overflow-y: auto;
+    }
+    .changes-list li {
+      padding: 6px 0;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
+      align-items: center;
+    }
+    input[type="search"], select {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.9rem;
+    }
+    input[type="search"] { flex: 1 1 260px; }
+    select { flex: 0 1 auto; }
+    .count-info { color: var(--muted); font-size: 0.85rem; margin-left: auto; }
+
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.88rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface-2);
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+    tr:hover td { background: rgba(88, 166, 255, 0.04); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: var(--surface-2);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.82rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+      border: 1px solid transparent;
+    }
+    .b-New { background: rgba(46,160,67,0.18); color: #56d364; border-color: rgba(46,160,67,0.4); }
+    .b-Available { background: rgba(63,185,80,0.12); color: #3fb950; border-color: rgba(63,185,80,0.35); }
+    .b-Takeover { background: rgba(210,153,34,0.18); color: #e3b341; border-color: rgba(210,153,34,0.45); }
+    .b-Taken { background: rgba(248,81,73,0.16); color: #ff7b72; border-color: rgba(248,81,73,0.4); }
+    .b-Stale, .b-Blocked { background: rgba(163,113,247,0.16); color: #d2a8ff; border-color: rgba(163,113,247,0.4); }
+    .b-Closed { background: rgba(110,118,129,0.18); color: #8b949e; border-color: rgba(110,118,129,0.4); }
+    .notes { color: var(--muted); font-size: 0.82rem; max-width: 260px; }
+    .labels { color: var(--muted); font-size: 0.8rem; max-width: 210px; }
+    .empty { padding: 32px; text-align: center; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Open-Source Issue Tracker</h1>
+        <div class="subtitle">Daily GitHub scraper &bull; Flags newly discovered, taken, stale, and takeover-candidate issues</div>
+      </div>
+      <div class="meta" id="meta">Loading tracker data...</div>
+    </header>
+
+    <section class="cards" id="cards"></section>
+
+    <details class="changes-box" id="changes-box" hidden>
+      <summary id="changes-summary">Status Changes Today</summary>
+      <ul class="changes-list" id="changes-list"></ul>
+    </details>
+
+    <div class="controls">
+      <input type="search" id="search" placeholder="Search repo, issue #, title, labels, or notes..." />
+      <select id="status-filter">
+        <option value="ALL">All Statuses</option>
+        <option value="ACTIONABLE">Actionable (New + Available + Takeover)</option>
+        <option value="New">New</option>
+        <option value="Available">Available</option>
+        <option value="Takeover Candidate">Takeover Candidate</option>
+        <option value="Taken">Taken</option>
+        <option value="STALE_BLOCKED">Stale / Blocked</option>
+        <option value="Closed">Closed</option>
+      </select>
+      <select id="track-filter">
+        <option value="ALL">All Tracks</option>
+      </select>
+      <select id="mode-filter">
+        <option value="ALL">All Modes</option>
+      </select>
+      <select id="sort-by">
+        <option value="smart">Sort: Actionable + Score</option>
+        <option value="score">Sort: Score (High → Low)</option>
+        <option value="updated">Sort: Updated (Newest)</option>
+        <option value="found">Sort: Date Found (Newest)</option>
+      </select>
+      <span class="count-info" id="count-info"></span>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Score</th>
+            <th>Status</th>
+            <th>Repo</th>
+            <th>Issue</th>
+            <th>Track / Mode</th>
+            <th>Labels</th>
+            <th>Updated</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+      <div class="empty" id="empty" hidden>No matching issues found.</div>
+    </div>
+  </div>
+
+  <script>
+    const STATUS_ORDER = {
+      "New": 0,
+      "Takeover Candidate": 1,
+      "Available": 2,
+      "Taken": 3,
+      "Stale": 4,
+      "Blocked": 5,
+      "Closed": 6,
+    };
+
+    let allIssues = [];
+    let activeStatus = "ALL";
+
+    function esc(str) {
+      return String(str ?? "").replace(/[&<>"']/g, s => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[s]));
+    }
+
+    function badgeClass(status) {
+      if (status === "Takeover Candidate") return "b-Takeover";
+      return "b-" + status;
+    }
+
+    function renderCards(counts) {
+      const defs = [
+        { key: "ALL", label: "Total Tracked", val: counts.total, cls: "" },
+        { key: "New", label: "New Today", val: counts.new, cls: "c-new" },
+        { key: "Available", label: "Available", val: counts.available, cls: "c-available" },
+        { key: "Takeover Candidate", label: "Takeover Candidate", val: counts.takeover, cls: "c-takeover" },
+        { key: "Taken", label: "Taken", val: counts.taken, cls: "c-taken" },
+        { key: "STALE_BLOCKED", label: "Stale / Blocked", val: counts.stale_blocked, cls: "c-stale" },
+        { key: "Closed", label: "Closed", val: counts.closed, cls: "c-closed" },
+      ];
+      const cardsEl = document.getElementById("cards");
+      cardsEl.innerHTML = defs.map(d => `
+        <div class="card ${activeStatus === d.key ? "active" : ""}" data-status="${d.key}">
+          <div class="card-label">${d.label}</div>
+          <div class="card-val ${d.cls}">${d.val ?? 0}</div>
+        </div>
+      `).join("");
+      cardsEl.querySelectorAll(".card").forEach(el => {
+        el.addEventListener("click", () => {
+          activeStatus = el.dataset.status;
+          document.getElementById("status-filter").value = activeStatus;
+          renderCards(counts);
+          renderTable();
+        });
+      });
+    }
+
+    function renderChanges(changes) {
+      const box = document.getElementById("changes-box");
+      if (!changes || !changes.length) {
+        box.hidden = true;
+        return;
+      }
+      box.hidden = false;
+      document.getElementById("changes-summary").textContent =
+        `Status Changes Today (${changes.length})`;
+      document.getElementById("changes-list").innerHTML = changes.map(c => `
+        <li>
+          <code>${esc(c.REPO)}</code>
+          <a href="${esc(c.URL)}" target="_blank" rel="noopener">${esc(c.ISSUE_NUM)} ${esc(c.TITLE)}</a>
+          <span>${esc(c.OLD_STATUS)} &rarr; <strong>${esc(c.NEW_STATUS)}</strong></span>
+          <span class="notes">(${esc(c.NOTES)})</span>
+        </li>
+      `).join("");
+    }
+
+    function populateSelect(id, values) {
+      const sel = document.getElementById(id);
+      values.sort().forEach(v => {
+        const opt = document.createElement("option");
+        opt.value = v;
+        opt.textContent = v;
+        sel.appendChild(opt);
+      });
+    }
+
+    function renderTable() {
+      const q = document.getElementById("search").value.trim().toLowerCase();
+      const statusVal = document.getElementById("status-filter").value;
+      const trackVal = document.getElementById("track-filter").value;
+      const modeVal = document.getElementById("mode-filter").value;
+      const sortBy = document.getElementById("sort-by").value;
+
+      let filtered = allIssues.filter(item => {
+        if (statusVal === "ACTIONABLE") {
+          if (!["New", "Available", "Takeover Candidate"].includes(item.STATUS)) return false;
+        } else if (statusVal === "STALE_BLOCKED") {
+          if (!["Stale", "Blocked"].includes(item.STATUS)) return false;
+        } else if (statusVal !== "ALL" && item.STATUS !== statusVal) {
+          return false;
+        }
+        if (trackVal !== "ALL" && item.TRACK !== trackVal) return false;
+        if (modeVal !== "ALL" && item.MODE !== modeVal) return false;
+        if (q) {
+          const hay = `${item.REPO} ${item.ISSUE_NUM} ${item.TITLE} ${item.LABELS} ${item.NOTES} ${item.LANGUAGE}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortBy === "smart") {
+          const sa = STATUS_ORDER[a.STATUS] ?? 9;
+          const sb = STATUS_ORDER[b.STATUS] ?? 9;
+          if (sa !== sb) return sa - sb;
+          if ((b.SCORE || 0) !== (a.SCORE || 0)) return (b.SCORE || 0) - (a.SCORE || 0);
+          return (b.UPDATED || "").localeCompare(a.UPDATED || "");
+        }
+        if (sortBy === "score") return (b.SCORE || 0) - (a.SCORE || 0);
+        if (sortBy === "updated") return (b.UPDATED || "").localeCompare(a.UPDATED || "");
+        return (b.DATE_FOUND || "").localeCompare(a.DATE_FOUND || "");
+      });
+
+      document.getElementById("count-info").textContent = `Showing ${filtered.length} of ${allIssues.length}`;
+      const tbody = document.getElementById("tbody");
+      const empty = document.getElementById("empty");
+      if (!filtered.length) {
+        tbody.innerHTML = "";
+        empty.hidden = false;
+        return;
+      }
+      empty.hidden = true;
+      tbody.innerHTML = filtered.map(item => `
+        <tr>
+          <td><strong>${esc(item.SCORE)}</strong></td>
+          <td><span class="badge ${badgeClass(item.STATUS)}">${esc(item.STATUS)}</span></td>
+          <td>
+            <code>${esc(item.REPO)}</code>
+            <div class="notes">${esc(item.LANGUAGE)}</div>
+          </td>
+          <td>
+            <a href="${esc(item.URL)}" target="_blank" rel="noopener">
+              <strong>${esc(item.ISSUE_NUM)}</strong> ${esc(item.TITLE)}
+            </a>
+            <div class="notes">Found ${esc(item.DATE_FOUND)} &bull; Checked ${esc(item.LAST_CHECKED || item.DATE_FOUND)}</div>
+          </td>
+          <td>
+            <div>${esc(item.TRACK)}</div>
+            <div class="notes">${esc(item.MODE)}</div>
+          </td>
+          <td class="labels">${esc(item.LABELS)}</td>
+          <td style="white-space:nowrap">${esc(item.UPDATED)}</td>
+          <td class="notes">${esc(item.NOTES)}</td>
+        </tr>
+      `).join("");
+    }
+
+    async function init() {
+      const resp = await fetch("./docs/data.json?_=" + Date.now());
+      const data = await resp.json();
+      allIssues = data.issues || [];
+      document.getElementById("meta").innerHTML =
+        `Last updated: <strong>${esc(data.generated_at)}</strong><br/>GitHub user: <code>${esc(data.github_user)}</code>`;
+      renderCards(data.counts || {});
+      renderChanges(data.status_changes || []);
+      populateSelect("track-filter", [...new Set(allIssues.map(i => i.TRACK).filter(Boolean))]);
+      populateSelect("mode-filter", [...new Set(allIssues.map(i => i.MODE).filter(Boolean))]);
+
+      ["search", "track-filter", "mode-filter", "sort-by"].forEach(id => {
+        document.getElementById(id).addEventListener("input", renderTable);
+        document.getElementById(id).addEventListener("change", renderTable);
+      });
+      document.getElementById("status-filter").addEventListener("change", e => {
+        activeStatus = e.target.value;
+        renderCards(data.counts || {});
+        renderTable();
+      });
+      renderTable();
+    }
+
+    init().catch(err => {
+      document.getElementById("meta").textContent = "Failed to load data.json: " + err;
+    });
+  </script>
+</body>
+</html>

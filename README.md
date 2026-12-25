@@ -1,17 +1,19 @@
-# GSoC 2027 & Open-Source Mentorship Workspace
+# OSS Issue Tracker
 
-**Local Folder:** `/home/soaad/Downloads/gsoc_2027_workspace/`  
-**GitHub Profile:** `https://github.com/hasanrashid`  
-**Last Updated:** December 13, 2026
+Automated daily GitHub issue scraper & single tracker with takeover-candidate detection and a live GitHub Pages dashboard.
 
-## Files in This Folder (Upload / Point Gemini Here)
+**Live Tracker:** https://hasanrashid.github.io/oss-issue-tracker/
 
-1. **[CONTINUE_WITH_GEMINI.md](CONTINUE_WITH_GEMINI.md)** — Start here when opening a new Gemini session or Notebook. Contains verified candidate snapshot, post-cleanup GitHub state, constraints, and next-step prompts.
-2. **[PROFILE_STRENGTHENING_PLAYBOOK.md](PROFILE_STRENGTHENING_PLAYBOOK.md)** — 4-pillar execution playbook (pinned repos, 3 merged code+test PRs, community visibility, proposal strategy) + full 2027 calendar across GSoC, LFX Mentorship, GSoD, MLH, Summer of Bitcoin, JSoC, and NLnet.
-3. **[GSOC_2027_REALISTIC_PLAN.md](GSOC_2027_REALISTIC_PLAN.md)** — Non-sycophantic assessment of strengths, rejection risks, financial ROI, and Dec 2026–May 2027 timeline.
-4. **[TARGET_ORGS_AND_PROGRAMS.md](TARGET_ORGS_AND_PROGRAMS.md)** — Ranked target organizations (`sktime`, CNCF/LFX/Grafana/Kubernetes, `Matplotlib`, `ClickHouse`) and program comparison.
-5. **[GITHUB_CLEANUP_AND_PR_CHECKLIST.md](GITHUB_CLEANUP_AND_PR_CHECKLIST.md)** — GitHub cleanup & PR discipline checklist.
-6. **[ground_truth_profile.md](ground_truth_profile.md)** — Single source of truth for verified experience, tools, dates, and strict do-not-include rules.
-7. **[scripts/aggregate_issues.py](scripts/aggregate_issues.py)** & **[run_daily_issues.sh](run_daily_issues.sh)** — Daily open-source issue aggregator & tracker (runs daily via `cron` on Ubuntu; always includes `matplotlib`, `pandas`, `numpy`, and `grafana`, plus AI/ML, CNCF/LFX, and global discovery; refreshes existing `issue_tracker.csv` rows to mark `Taken`, `Takeover Candidate` when someone claimed >7 days ago with no PR/activity since, `Stale`/`Blocked`, or `Closed`).
-8. **[weekly_issues_digest.md](weekly_issues_digest.md)** — Latest at-a-glance daily digest (`Status Changes Today`, `Takeover Candidates`, `Level-Up`, `AI/ML`, and `Starter` issues).
-9. **[issue_tracker.csv](issue_tracker.csv)** — Single persistent tracker of discovered issues and their live status (`New`, `Available`, `Taken`, `Takeover Candidate`, `Stale`, `Blocked`, `Closed`).
+## How It Works
+
+1. **Daily Scrape ([.github/workflows/daily-scrape.yml](.github/workflows/daily-scrape.yml)):** Runs daily via GitHub Actions (`scripts/aggregate_issues.py`) to discover open, unassigned, triaged issues across core, AI/ML, agent/MCP, and general OSS repositories.
+2. **Single Tracker ([issue_tracker.csv](issue_tracker.csv)):** Refreshes all non-closed tracked issues and updates their lifecycle status:
+   - `New` — newly discovered today and unclaimed
+   - `Available` — previously discovered, still open and unclaimed
+   - `Takeover Candidate` — someone expressed intent to work on it >7 days ago with no open PR since
+   - `Taken` — assigned, has an open linked PR, or claimed within the last 7 days
+   - `Stale` / `Blocked` — locked or labeled stale/blocked
+   - `Closed` — closed on GitHub
+3. **At-a-Glance Views:**
+   - Interactive web UI at https://hasanrashid.github.io/oss-issue-tracker/ (powered by `docs/data.json`)
+   - Markdown summary in [weekly_issues_digest.md](weekly_issues_digest.md)
