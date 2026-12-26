@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 15:42 UTC",
+  "generated_at": "2026-12-26 18:31 UTC",
   "github_user": "hasanrashid",
   "claim_days": 7,
   "pinned_repos": [
@@ -16,50 +16,77 @@
     "tektoncd/cli": 1
   },
   "counts": {
-    "total": 194,
-    "new": 21,
-    "available": 44,
-    "takeover": 44,
-    "taken": 57,
+    "total": 213,
+    "new": 32,
+    "available": 45,
+    "takeover": 46,
+    "taken": 61,
     "stale_blocked": 19,
-    "closed": 9
+    "closed": 10
   },
   "status_changes": [
-    {
-      "REPO": "sktime/sktime",
-      "ISSUE_NUM": "#12532",
-      "TITLE": "[BUG] weekly estimator workflows run estimators tagged tests:skip_all / tests:skip_by_name",
-      "OLD_STATUS": "New",
-      "NEW_STATUS": "Taken",
-      "NOTES": "Open PR #12553",
-      "URL": "https://github.com/sktime/sktime/issues/12532"
-    },
-    {
-      "REPO": "microsoft/apm",
-      "ISSUE_NUM": "#7668",
-      "TITLE": "[FEATURE] Policy rule for which MCP registry a server may come from",
-      "OLD_STATUS": "New",
-      "NEW_STATUS": "Taken",
-      "NOTES": "Assigned to @ahmersohail00",
-      "URL": "https://github.com/microsoft/apm/issues/7668"
-    },
     {
       "REPO": "lingdojo/kana-dojo",
       "ISSUE_NUM": "#36319",
       "TITLE": "[good first issue, hacktoberfest] \ud83c\udf0a Add new Video Game Quote 575 (good-first-issue)",
-      "OLD_STATUS": "New",
-      "NEW_STATUS": "Taken",
-      "NOTES": "Open PR #36326",
+      "OLD_STATUS": "Taken",
+      "NEW_STATUS": "Available",
+      "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36319"
     },
     {
-      "REPO": "Siddhant-K-code/agent-trace",
-      "ISSUE_NUM": "#931",
-      "TITLE": "[Bug]: `files_scoped` compares raw path strings, so `..` passes and absolute or relative paths fail",
+      "REPO": "shuxiachai/academic-commercialization-agent",
+      "ISSUE_NUM": "#1392",
+      "TITLE": "Say where a finished run will be without pointing to the left, and line up the email link under it",
       "OLD_STATUS": "New",
       "NEW_STATUS": "Taken",
-      "NOTES": "Assigned to @sep-zxy",
-      "URL": "https://github.com/Siddhant-K-code/agent-trace/issues/931"
+      "NOTES": "Open PR #1396",
+      "URL": "https://github.com/shuxiachai/academic-commercialization-agent/issues/1392"
+    },
+    {
+      "REPO": "Project-HAMi/HAMi",
+      "ISSUE_NUM": "#4020",
+      "TITLE": "Scheduler: Pod rejected with 0 GPU cores requested when core quota is already exceeded",
+      "OLD_STATUS": "New",
+      "NEW_STATUS": "Taken",
+      "NOTES": "Assigned to @man-singh-dev",
+      "URL": "https://github.com/Project-HAMi/HAMi/issues/4020"
+    },
+    {
+      "REPO": "F3-Nation/f3-nation",
+      "ISSUE_NUM": "#2387",
+      "TITLE": "test(admin): the org editor's picked-logo test fails at random in CI",
+      "OLD_STATUS": "New",
+      "NEW_STATUS": "Closed",
+      "NOTES": "Issue closed on GitHub",
+      "URL": "https://github.com/F3-Nation/f3-nation/issues/2387"
+    },
+    {
+      "REPO": "lingdojo/kana-dojo",
+      "ISSUE_NUM": "#36374",
+      "TITLE": "[good first issue, hacktoberfest] \u26e9\ufe0f Add new Japanese Proverb 260 (good-first-issue)",
+      "OLD_STATUS": "New",
+      "NEW_STATUS": "Taken",
+      "NOTES": "Assigned to @tusharrr5",
+      "URL": "https://github.com/lingdojo/kana-dojo/issues/36374"
+    },
+    {
+      "REPO": "lingdojo/kana-dojo",
+      "ISSUE_NUM": "#36368",
+      "TITLE": "[good first issue, hacktoberfest] \ud83c\udf3a Add new Japan Fact 2235 (good-first-issue)",
+      "OLD_STATUS": "New",
+      "NEW_STATUS": "Taken",
+      "NOTES": "Assigned to @shreyash0x",
+      "URL": "https://github.com/lingdojo/kana-dojo/issues/36368"
+    },
+    {
+      "REPO": "career-ops-hq/career-ops",
+      "ISSUE_NUM": "#10140",
+      "TITLE": "test(cover-letter): check the exact 30-character role segment of the default file name",
+      "OLD_STATUS": "New",
+      "NEW_STATUS": "Taken",
+      "NOTES": "Assigned to @CandiceLuo123",
+      "URL": "https://github.com/career-ops-hq/career-ops/issues/10140"
     }
   ],
   "issues": [
@@ -332,7 +359,7 @@
       "UPDATED": "2026-11-24",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @nikunjmathur08 805d ago; no PR (last comment 31d ago)",
+      "NOTES": "Claimed by @nikunjmathur08 805d ago; no PR (last comment 32d ago)",
       "URL": "https://github.com/grafana/grafana/issues/67028"
     },
     {
@@ -412,7 +439,7 @@
       "UPDATED": "2026-10-20",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @Aparajith24 106d ago; no PR (last comment 67d ago)",
+      "NOTES": "Claimed by @Aparajith24 106d ago; no PR (last comment 68d ago)",
       "URL": "https://github.com/grafana/grafana/issues/90447"
     },
     {
@@ -604,7 +631,7 @@
       "UPDATED": "2026-11-08",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @cliffpyles 498d ago; no PR (last comment 48d ago)",
+      "NOTES": "Claimed by @cliffpyles 499d ago; no PR (last comment 48d ago)",
       "URL": "https://github.com/grafana/grafana/issues/73434"
     },
     {
@@ -1132,7 +1159,7 @@
       "UPDATED": "2026-12-23",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @floattheboat 290d ago; no PR (last comment 3d ago)",
+      "NOTES": "Claimed by @floattheboat 291d ago; no PR (last comment 3d ago)",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/12505"
     },
     {
@@ -1420,7 +1447,7 @@
       "UPDATED": "2026-12-24",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @kavyansh-1 15d ago; no PR (last comment 2d ago)",
+      "NOTES": "Claimed by @kavyansh-1 16d ago; no PR (last comment 2d ago)",
       "URL": "https://github.com/sktime/sktime/issues/12186"
     },
     {
@@ -1436,7 +1463,7 @@
       "UPDATED": "2026-12-19",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @story645 11d ago; no PR (last comment 7d ago)",
+      "NOTES": "Claimed by @story645 12d ago; no PR (last comment 7d ago)",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32781"
     },
     {
@@ -1484,7 +1511,7 @@
       "UPDATED": "2026-12-23",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @gurinderpreetbrraich-cyber 40d ago; no PR (last comment 2d ago)",
+      "NOTES": "Claimed by @gurinderpreetbrraich-cyber 40d ago; no PR (last comment 3d ago)",
       "URL": "https://github.com/huggingface/peft/issues/2310"
     },
     {
@@ -1548,7 +1575,7 @@
       "UPDATED": "2026-11-16",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @tkbeheranc 39d ago; no PR (last comment 39d ago)",
+      "NOTES": "Claimed by @tkbeheranc 40d ago; no PR (last comment 39d ago)",
       "URL": "https://github.com/langchain-ai/langgraph/issues/2555"
     },
     {
@@ -1660,7 +1687,7 @@
       "UPDATED": "2026-12-22",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @Nishant-S-Bhardwaj 70d ago; no PR (last comment 3d ago)",
+      "NOTES": "Claimed by @Nishant-S-Bhardwaj 70d ago; no PR (last comment 4d ago)",
       "URL": "https://github.com/grafana/grafana/issues/100059"
     },
     {
@@ -1692,7 +1719,7 @@
       "UPDATED": "2026-12-11",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @Samyra312007 14d ago; no PR or activity since",
+      "NOTES": "Claimed by @Samyra312007 15d ago; no PR or activity since",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/3786"
     },
     {
@@ -1772,7 +1799,7 @@
       "UPDATED": "2026-10-21",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @tohskai 498d ago; no PR (last comment 463d ago)",
+      "NOTES": "Claimed by @tohskai 498d ago; no PR (last comment 464d ago)",
       "URL": "https://github.com/huggingface/transformers/issues/40170"
     },
     {
@@ -1916,7 +1943,7 @@
       "UPDATED": "2026-12-24",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @jorisvandenbossche 64d ago; no PR (last comment 1d ago)",
+      "NOTES": "Claimed by @jorisvandenbossche 64d ago; no PR (last comment 2d ago)",
       "URL": "https://github.com/pandas-dev/pandas/issues/71476"
     },
     {
@@ -2650,9 +2677,9 @@
       "TITLE": "[good first issue, hacktoberfest] \ud83c\udf0a Add new Video Game Quote 575 (good-first-issue)",
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
       "UPDATED": "2026-12-25",
-      "STATUS": "Taken",
+      "STATUS": "Available",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Open PR #36326",
+      "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36319"
     },
     {
@@ -2780,7 +2807,7 @@
       "UPDATED": "2026-12-26",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @huige66631 150d ago; no PR or activity since",
+      "NOTES": "Claimed by @huige66631 151d ago; no PR or activity since",
       "URL": "https://github.com/langbot-app/LangBot/issues/2229"
     },
     {
@@ -2858,9 +2885,9 @@
       "TITLE": "Say where a finished run will be without pointing to the left, and line up the email link under it",
       "LABELS": "bug, good first issue",
       "UPDATED": "2026-12-26",
-      "STATUS": "New",
+      "STATUS": "Taken",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Clean & unclaimed",
+      "NOTES": "Open PR #1396",
       "URL": "https://github.com/shuxiachai/academic-commercialization-agent/issues/1392"
     },
     {
@@ -2906,9 +2933,9 @@
       "TITLE": "Scheduler: Pod rejected with 0 GPU cores requested when core quota is already exceeded",
       "LABELS": "kind/bug, good first issue",
       "UPDATED": "2026-12-26",
-      "STATUS": "New",
+      "STATUS": "Taken",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Clean & unclaimed",
+      "NOTES": "Assigned to @man-singh-dev",
       "URL": "https://github.com/Project-HAMi/HAMi/issues/4020"
     },
     {
@@ -2970,9 +2997,9 @@
       "TITLE": "test(admin): the org editor's picked-logo test fails at random in CI",
       "LABELS": "good first issue, app: admin",
       "UPDATED": "2026-12-26",
-      "STATUS": "New",
+      "STATUS": "Closed",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Clean & unclaimed",
+      "NOTES": "Issue closed on GitHub",
       "URL": "https://github.com/F3-Nation/f3-nation/issues/2387"
     },
     {
@@ -2986,9 +3013,9 @@
       "TITLE": "[good first issue, hacktoberfest] \u26e9\ufe0f Add new Japanese Proverb 260 (good-first-issue)",
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
       "UPDATED": "2026-12-26",
-      "STATUS": "New",
+      "STATUS": "Taken",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Clean & unclaimed",
+      "NOTES": "Assigned to @tusharrr5",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36374"
     },
     {
@@ -3018,9 +3045,9 @@
       "TITLE": "[good first issue, hacktoberfest] \ud83c\udf3a Add new Japan Fact 2235 (good-first-issue)",
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
       "UPDATED": "2026-12-26",
-      "STATUS": "New",
+      "STATUS": "Taken",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Clean & unclaimed",
+      "NOTES": "Assigned to @shreyash0x",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36368"
     },
     {
@@ -3034,9 +3061,9 @@
       "TITLE": "test(cover-letter): check the exact 30-character role segment of the default file name",
       "LABELS": "good first issue, javascript, first-timers-only",
       "UPDATED": "2026-12-26",
-      "STATUS": "New",
+      "STATUS": "Taken",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Clean & unclaimed",
+      "NOTES": "Assigned to @CandiceLuo123",
       "URL": "https://github.com/career-ops-hq/career-ops/issues/10140"
     },
     {
@@ -3116,7 +3143,7 @@
       "UPDATED": "2026-12-24",
       "STATUS": "Takeover Candidate",
       "LAST_CHECKED": "2026-12-26",
-      "NOTES": "Claimed by @thocsmith 11d ago; no PR (last comment 1d ago)",
+      "NOTES": "Claimed by @thocsmith 11d ago; no PR (last comment 2d ago)",
       "URL": "https://github.com/tangency-labs/solidcraft/issues/13827"
     },
     {
@@ -3166,6 +3193,310 @@
       "LAST_CHECKED": "2026-12-26",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/mlflow/mlflow/issues/29529"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "EschatiaLabs/localdive",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "AI/ML: Agents & LLM",
+      "SCORE": 95,
+      "ISSUE_NUM": "#158",
+      "TITLE": "Hosted test mode for people without a GPU, plus a Hermes Agent demo",
+      "LABELS": "enhancement, area: hermes, area: docs",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/EschatiaLabs/localdive/issues/158"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "jasonsutter87/sketchcraft",
+      "LANGUAGE": "Rust",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "AI/ML: Agents & LLM",
+      "SCORE": 85,
+      "ISSUE_NUM": "#990",
+      "TITLE": "RenderCraft tools in SketchCraft's MCP server",
+      "LABELS": "enhancement, agents, rendering",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/jasonsutter87/sketchcraft/issues/990"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "skillshield-hq/skillshield",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#66",
+      "TITLE": "Detection gap: instruction override in languages other than English",
+      "LABELS": "help wanted, good first issue, detection-gap",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/skillshield-hq/skillshield/issues/66"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "pytorch/pytorch",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#106571",
+      "TITLE": "Enable more flake8-bugbear lints",
+      "LABELS": "good first issue, module: lint, triaged, enhancement, better-engineering",
+      "UPDATED": "2026-12-26",
+      "STATUS": "Takeover Candidate",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Claimed by @RohanIyer136 99d ago; no PR (last comment 0d ago)",
+      "URL": "https://github.com/pytorch/pytorch/issues/106571"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "python-trio/trio",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#3221",
+      "TITLE": "Some functions and properties in the documentation have no docstring",
+      "LABELS": "good first issue, docs",
+      "UPDATED": "2026-12-26",
+      "STATUS": "Takeover Candidate",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Claimed by @Madhur-7568 176d ago; no PR (last comment 176d ago)",
+      "URL": "https://github.com/python-trio/trio/issues/3221"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "shuxiachai/academic-commercialization-agent",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#1389",
+      "TITLE": "Don't leave the hidden file control for a paper without a name",
+      "LABELS": "bug, good first issue",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/shuxiachai/academic-commercialization-agent/issues/1389"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "foxcpp/maddy",
+      "LANGUAGE": "Go",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#440",
+      "TITLE": "Replace home-made token bucket implementation with golang.org/x/time/rate",
+      "LABELS": "good first issue, enhancement",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/foxcpp/maddy/issues/440"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "lingdojo/kana-dojo",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#36389",
+      "TITLE": "[good first issue, hacktoberfest] \ud83c\udf8f Add new Video Game Quote 766 (good-first-issue)",
+      "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/lingdojo/kana-dojo/issues/36389"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "permitzip/mutinybim",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#2394",
+      "TITLE": "Civil starter: work through topsoil stripping without double-counting subgrade excavation",
+      "LABELS": "documentation, good first issue, discipline: civil, area: docs",
+      "UPDATED": "2026-12-23",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/permitzip/mutinybim/issues/2394"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "permitzip/mutinybim",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#2393",
+      "TITLE": "Structural starter: keep stair upper arrival evidence separate from unrelated lower support",
+      "LABELS": "enhancement, good first issue, discipline: structural, area: testing",
+      "UPDATED": "2026-12-23",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/permitzip/mutinybim/issues/2393"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "graphistry/pygraphistry",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 90,
+      "ISSUE_NUM": "#3115",
+      "TITLE": "GFQL: GPU support for the lazy one-hop top-N route (lazy_hop_rows)",
+      "LABELS": "enhancement, help wanted, gfql, ai-friendly, performance",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/graphistry/pygraphistry/issues/3115"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "graphistry/pygraphistry",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 90,
+      "ISSUE_NUM": "#3114",
+      "TITLE": "GFQL: apply ORDER BY ... LIMIT before materializing every match in lazy_hop_rows",
+      "LABELS": "enhancement, help wanted, gfql, ai-friendly, performance",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/graphistry/pygraphistry/issues/3114"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "anthropics/claude-code",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "AI/ML: Agents & LLM",
+      "SCORE": 85,
+      "ISSUE_NUM": "#116736",
+      "TITLE": "[FEATURE] Claude Duet: subscribe to MCP Events from connectors and start a turn when an event arrives",
+      "LABELS": "enhancement, area:mcp",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/anthropics/claude-code/issues/116736"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "ThinkFlowLab/openSkydive",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#758",
+      "TITLE": "Add a second local speech engine for Local ASR + Chat",
+      "LABELS": "enhancement",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/ThinkFlowLab/openSkydive/issues/758"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "ThinkFlowLab/openSkydive",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#757",
+      "TITLE": "Show the model's replies when Local ASR + Chat is the live voice",
+      "LABELS": "enhancement",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/ThinkFlowLab/openSkydive/issues/757"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "jasonsutter87/sketchcraft",
+      "LANGUAGE": "Rust",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#993",
+      "TITLE": "Better together: SketchCraft and RenderCraft",
+      "LABELS": "enhancement, rendering",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/jasonsutter87/sketchcraft/issues/993"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#333",
+      "TITLE": "v1.6.1: wrong token after \"How can\" in replies to \"hi\", same with DRAFTS=0 and EXPERT_TOPP= (2.9bpw)",
+      "LABELS": "bug",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks/issues/333"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "igerber/diff-diff",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#1217",
+      "TITLE": "SpilloverDiD and LWDiD event studies mark the wrong reference row, or none, when periods are two apart",
+      "LABELS": "bug, backlog, priority: low, effort: quick, area: methodology",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/igerber/diff-diff/issues/1217"
+    },
+    {
+      "DATE_FOUND": "2026-12-26",
+      "REPO": "igerber/diff-diff",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#1216",
+      "TITLE": "ImputationDiD and TwoStageDiD: balance_e leaves no effects when periods are two apart",
+      "LABELS": "bug, backlog, priority: medium, effort: quick, area: methodology",
+      "UPDATED": "2026-12-26",
+      "STATUS": "New",
+      "LAST_CHECKED": "2026-12-26",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/igerber/diff-diff/issues/1216"
     }
   ]
 }
