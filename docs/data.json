@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 21:06 UTC",
+  "generated_at": "2027-01-02 19:12 UTC",
   "github_user": "hasanrashid",
   "claim_days": 7,
   "pinned_repos": [
@@ -9,6 +9,7 @@
     "grafana/grafana"
   ],
   "familiar_repos": {
+    "hasanrashid/tokgraft": 3,
     "pandas-dev/pandas": 1,
     "matplotlib/matplotlib": 4,
     "sktime/sktime": 1,
@@ -17,221 +18,140 @@
     "tektoncd/cli": 1
   },
   "counts": {
-    "total": 366,
-    "new": 15,
-    "available": 98,
-    "takeover": 59,
-    "taken": 104,
+    "total": 395,
+    "new": 26,
+    "available": 103,
+    "takeover": 63,
+    "taken": 108,
     "stale_blocked": 16,
-    "closed": 74
+    "closed": 79
   },
   "status_changes": [
     {
-      "REPO": "OSGeo/grass",
-      "ISSUE_NUM": "#3406",
-      "TITLE": "[Help needed] Adjusting build for code coverage",
-      "OLD_STATUS": "Takeover Candidate",
+      "REPO": "open-telemetry/opentelemetry-python",
+      "ISSUE_NUM": "#3706",
+      "TITLE": "Application freezes up after X amount of transactions when running two TracerProviders",
+      "OLD_STATUS": "Available",
       "NEW_STATUS": "Taken",
-      "NOTES": "Open PR #8622",
-      "URL": "https://github.com/OSGeo/grass/issues/3406"
+      "NOTES": "Claimed by @SankalpPandey-56 (0d ago)",
+      "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/3706"
+    },
+    {
+      "REPO": "numpy/numpy",
+      "ISSUE_NUM": "#15567",
+      "TITLE": "DOC: how to find your way in the code, for instance the dot function",
+      "OLD_STATUS": "Taken",
+      "NEW_STATUS": "Takeover Candidate",
+      "NOTES": "Claimed by @SanishDalvi 8d ago; no PR or activity since",
+      "URL": "https://github.com/numpy/numpy/issues/15567"
     },
     {
       "REPO": "lingdojo/kana-dojo",
-      "ISSUE_NUM": "#36258",
-      "TITLE": "[good first issue, hacktoberfest] \ud83e\udd8a Add new Theme: Tsukimi Night (good-first-issue)",
+      "ISSUE_NUM": "#36374",
+      "TITLE": "[good first issue, hacktoberfest] \u26e9\ufe0f Add new Japanese Proverb 260 (good-first-issue)",
       "OLD_STATUS": "Taken",
       "NEW_STATUS": "Closed",
       "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/lingdojo/kana-dojo/issues/36258"
+      "URL": "https://github.com/lingdojo/kana-dojo/issues/36374"
+    },
+    {
+      "REPO": "lingdojo/kana-dojo",
+      "ISSUE_NUM": "#36389",
+      "TITLE": "[good first issue, hacktoberfest] \ud83c\udf8f Add new Video Game Quote 766 (good-first-issue)",
+      "OLD_STATUS": "Taken",
+      "NEW_STATUS": "Closed",
+      "NOTES": "Issue closed on GitHub",
+      "URL": "https://github.com/lingdojo/kana-dojo/issues/36389"
     },
     {
       "REPO": "pandas-dev/pandas",
-      "ISSUE_NUM": "#49516",
-      "TITLE": "BUG: Full outer of single index dataframe on multi-index dataframe behavior not as expected",
+      "ISSUE_NUM": "#73347",
+      "TITLE": "DISC: Should reporters get a first chance to `/take` their own issue?",
       "OLD_STATUS": "Available",
       "NEW_STATUS": "Taken",
-      "NOTES": "Open PR #73432",
-      "URL": "https://github.com/pandas-dev/pandas/issues/49516"
+      "NOTES": "Open PR #73443",
+      "URL": "https://github.com/pandas-dev/pandas/issues/73347"
     },
     {
-      "REPO": "openxla/xla",
-      "ISSUE_NUM": "#53954",
-      "TITLE": "Elide the SPMD predicate all-reduce for independent batched while loops",
+      "REPO": "Vladimir-Human/ru-marketplace-mcp",
+      "ISSUE_NUM": "#402",
+      "TITLE": "[feature] Grocery Quality Benchmark \u2014 \u044d\u0442\u0430\u043b\u043e\u043d\u043d\u044b\u0435 \u0441\u0446\u0435\u043d\u0430\u0440\u0438\u0438 \u0438 \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 quality gates",
+      "OLD_STATUS": "Available",
+      "NEW_STATUS": "Closed",
+      "NOTES": "Issue closed on GitHub",
+      "URL": "https://github.com/Vladimir-Human/ru-marketplace-mcp/issues/402"
+    },
+    {
+      "REPO": "Alishahryar1/free-claude-code",
+      "ISSUE_NUM": "#2757",
+      "TITLE": "Billing issue",
       "OLD_STATUS": "Available",
       "NEW_STATUS": "Taken",
-      "NOTES": "Open PR #56573",
-      "URL": "https://github.com/openxla/xla/issues/53954"
+      "NOTES": "Open PR #2916",
+      "URL": "https://github.com/Alishahryar1/free-claude-code/issues/2757"
     },
     {
-      "REPO": "shuxiachai/academic-commercialization-agent",
-      "ISSUE_NUM": "#1457",
-      "TITLE": "Let a visitor of a shared report change the interface language and the theme",
-      "OLD_STATUS": "Taken",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/shuxiachai/academic-commercialization-agent/issues/1457"
-    },
-    {
-      "REPO": "lingdojo/kana-dojo",
-      "ISSUE_NUM": "#36550",
-      "TITLE": "[good first issue, hacktoberfest] \ud83c\udf62 Add new Japanese Idiom 154 (good-first-issue)",
+      "REPO": "pandas-dev/pandas",
+      "ISSUE_NUM": "#73360",
+      "TITLE": "CI: Nightly wheel builds are failing",
       "OLD_STATUS": "Available",
       "NEW_STATUS": "Closed",
       "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/lingdojo/kana-dojo/issues/36550"
-    },
-    {
-      "REPO": "lingdojo/kana-dojo",
-      "ISSUE_NUM": "#36547",
-      "TITLE": "[good first issue, hacktoberfest] \ud83c\udf71 Add new Video Game Quote 657 (good-first-issue)",
-      "OLD_STATUS": "Available",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/lingdojo/kana-dojo/issues/36547"
+      "URL": "https://github.com/pandas-dev/pandas/issues/73360"
     },
     {
       "REPO": "meshtastic/firmware",
-      "ISSUE_NUM": "#12847",
-      "TITLE": "[Bug]: Heltec Wireless Tracker: GPS time accepted before fix, blocks correct time from client",
+      "ISSUE_NUM": "#12853",
+      "TITLE": "[Bug]: When typing text in message box with MUI interface, no text wrap",
       "OLD_STATUS": "Available",
       "NEW_STATUS": "Taken",
-      "NOTES": "Open PR #12885",
-      "URL": "https://github.com/meshtastic/firmware/issues/12847"
+      "NOTES": "Open PR #533",
+      "URL": "https://github.com/meshtastic/firmware/issues/12853"
     },
     {
-      "REPO": "uber-go/nilaway",
-      "ISSUE_NUM": "#343",
-      "TITLE": "Initialization of a map behind a function barrier fools nilaway",
-      "OLD_STATUS": "Taken",
-      "NEW_STATUS": "Available",
-      "NOTES": "Clean & unclaimed",
-      "URL": "https://github.com/uber-go/nilaway/issues/343"
-    },
-    {
-      "REPO": "lingdojo/kana-dojo",
-      "ISSUE_NUM": "#36622",
-      "TITLE": "[good first issue, hacktoberfest] \ud83d\udc21 Add new Video Game Quote 360 (good-first-issue)",
-      "OLD_STATUS": "Available",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/lingdojo/kana-dojo/issues/36622"
-    },
-    {
-      "REPO": "lingdojo/kana-dojo",
-      "ISSUE_NUM": "#36620",
-      "TITLE": "[good first issue, hacktoberfest] \ud83c\udf58 Add new Anime Quote 685 (good-first-issue)",
-      "OLD_STATUS": "Available",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/lingdojo/kana-dojo/issues/36620"
-    },
-    {
-      "REPO": "nexu-io/opentv",
-      "ISSUE_NUM": "#1049",
-      "TITLE": "Repeated text errors from ComfyUI or FreeVideo can be mistaken for a transport stream and shift saved frames",
-      "OLD_STATUS": "Taken",
-      "NEW_STATUS": "Available",
-      "NOTES": "Clean & unclaimed",
-      "URL": "https://github.com/nexu-io/opentv/issues/1049"
-    },
-    {
-      "REPO": "pandas-dev/pandas",
-      "ISSUE_NUM": "#57709",
-      "TITLE": "BUG: Boxplot does not apply colors set by Matplotlib rcParams for certain plot elements",
-      "OLD_STATUS": "Taken",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/pandas-dev/pandas/issues/57709"
-    },
-    {
-      "REPO": "openspline/openspline",
-      "ISSUE_NUM": "#17",
-      "TITLE": "Improve avatar playback recovery",
-      "OLD_STATUS": "Taken",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/openspline/openspline/issues/17"
-    },
-    {
-      "REPO": "jo-duchan/tapflow",
-      "ISSUE_NUM": "#202",
-      "TITLE": "iOS simulator recording resolution is much lower than Android \u2014 record at native frame resolution",
-      "OLD_STATUS": "Available",
+      "REPO": "mattermost/mattermost",
+      "ISSUE_NUM": "#41244",
+      "TITLE": "[Bug]: Message sent in one tab comes back as a draft when another tab closes",
+      "OLD_STATUS": "Takeover Candidate",
       "NEW_STATUS": "Taken",
-      "NOTES": "Open PR #1655",
-      "URL": "https://github.com/jo-duchan/tapflow/issues/202"
-    },
-    {
-      "REPO": "Jittor/jittor",
-      "ISSUE_NUM": "#19251",
-      "TITLE": "[Bug] CUDA eval \u6a21\u5f0f\u4e0b RNN/LSTM/GRU \u53cd\u5411 SIGSEGV\uff08\u539f\u751f Jittor \u4e0e Torch shim \u5747\u5d29\u6e83\uff1bPyTorch \u629b RuntimeError\uff09",
-      "OLD_STATUS": "Available",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/Jittor/jittor/issues/19251"
-    },
-    {
-      "REPO": "Jittor/jittor",
-      "ISSUE_NUM": "#19250",
-      "TITLE": "[Bug] RNG/\u521d\u59cb\u5316\u4e0e Dropout \u5951\u7ea6\u4e0d\u4e00\u81f4\uff1aTensor.random_(generator=) \u4e0e\u663e\u5f0f generator out= \u5931\u8d25\u3001trunc_normal_/orthogonal_/sparse_ \u5ffd\u7565 torch seed/generator\u3001CUDA rng_state \u8bbe\u5907\u53c2\u6570\u4e0d\u6821\u9a8c\u3001F.dropout2d \u9ed8\u8ba4 identity \u4e14\u4e0d\u63a5\u53d7 training/inplace\u3001alpha p \u5b57\u7b26\u4e32/NaN \u4e0e int/bool dtype \u9759\u9ed8\u63a5\u53d7",
-      "OLD_STATUS": "Available",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/Jittor/jittor/issues/19250"
+      "NOTES": "Claimed by @Sahilxrajput (0d ago)",
+      "URL": "https://github.com/mattermost/mattermost/issues/41244"
     },
     {
       "REPO": "NVIDIA/aicr",
       "ISSUE_NUM": "#3263",
       "TITLE": "[Bug]: Allow NVIDIADriver creation independently of driver-CR activation",
-      "OLD_STATUS": "New",
-      "NEW_STATUS": "Taken",
-      "NOTES": "Assigned to @kundan121",
+      "OLD_STATUS": "Taken",
+      "NEW_STATUS": "Closed",
+      "NOTES": "Issue closed on GitHub",
       "URL": "https://github.com/NVIDIA/aicr/issues/3263"
     },
     {
-      "REPO": "stackshy/cloudemu",
-      "ISSUE_NUM": "#2428",
-      "TITLE": "AWS SNS: refuse a filter policy that is not valid JSON",
-      "OLD_STATUS": "New",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/stackshy/cloudemu/issues/2428"
+      "REPO": "NVIDIA/aicr",
+      "ISSUE_NUM": "#3536",
+      "TITLE": "docs(bundle): consume OCI bundles with Flux and Argo CD",
+      "OLD_STATUS": "Available",
+      "NEW_STATUS": "Taken",
+      "NOTES": "Assigned to @abhinandanjoshii",
+      "URL": "https://github.com/NVIDIA/aicr/issues/3536"
     },
     {
-      "REPO": "stackshy/cloudemu",
-      "ISSUE_NUM": "#2426",
-      "TITLE": "AWS S3: refuse a bucket policy that is not valid JSON",
-      "OLD_STATUS": "New",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/stackshy/cloudemu/issues/2426"
+      "REPO": "meshtastic/firmware",
+      "ISSUE_NUM": "#12879",
+      "TITLE": "[Bug]: Seeed MeshTracker X1 & T1000-E leave power-enable GPIOs HIGH (and nRF52 I2C pull-ups active) in System OFF",
+      "OLD_STATUS": "Available",
+      "NEW_STATUS": "Taken",
+      "NOTES": "Claimed by @supritborkar16 (0d ago)",
+      "URL": "https://github.com/meshtastic/firmware/issues/12879"
     },
     {
-      "REPO": "CoWork-OS/CoWork-OS",
-      "ISSUE_NUM": "#1541",
-      "TITLE": "Write a README for the finance data connector",
-      "OLD_STATUS": "New",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/CoWork-OS/CoWork-OS/issues/1541"
-    },
-    {
-      "REPO": "redhat-et/ripwire",
-      "ISSUE_NUM": "#488",
-      "TITLE": "[help wanted] A C# `using R = Lib.Real;` alias reaches the call resolver (CONTRIBUTING slice 2b)",
+      "REPO": "napari/napari",
+      "ISSUE_NUM": "#10063",
+      "TITLE": "Points `current_size` slider truncates fractional values to integer",
       "OLD_STATUS": "New",
       "NEW_STATUS": "Taken",
-      "NOTES": "Open PR #1232",
-      "URL": "https://github.com/redhat-et/ripwire/issues/488"
-    },
-    {
-      "REPO": "shuxiachai/academic-commercialization-agent",
-      "ISSUE_NUM": "#1817",
-      "TITLE": "Let a visitor type the topic on the home page, and keep it until they have signed up",
-      "OLD_STATUS": "New",
-      "NEW_STATUS": "Closed",
-      "NOTES": "Issue closed on GitHub",
-      "URL": "https://github.com/shuxiachai/academic-commercialization-agent/issues/1817"
+      "NOTES": "Claimed by @aryanxk02 (0d ago)",
+      "URL": "https://github.com/napari/napari/issues/10063"
     }
   ],
   "issues": [
@@ -247,7 +167,7 @@
       "LABELS": "enhancement",
       "UPDATED": "2026-12-12",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12283",
       "URL": "https://github.com/sktime/sktime/issues/10287"
     },
@@ -279,7 +199,7 @@
       "LABELS": "",
       "UPDATED": "2026-11-19",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tektoncd/cli/issues/3442"
     },
@@ -295,7 +215,7 @@
       "LABELS": "New feature, topic: animation, first-contribution",
       "UPDATED": "2026-12-10",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32850",
       "URL": "https://github.com/matplotlib/matplotlib/issues/31883"
     },
@@ -343,7 +263,7 @@
       "LABELS": "topic: text/fonts, first-contribution",
       "UPDATED": "2027-01-01",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32930",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32063"
     },
@@ -375,8 +295,8 @@
       "LABELS": "New feature, first-contribution",
       "UPDATED": "2026-12-12",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @WeatherGod 126d ago; no PR (last comment 20d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @WeatherGod 127d ago; no PR (last comment 21d ago)",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32246"
     },
     {
@@ -391,7 +311,7 @@
       "LABELS": "topic: ticks axis labels, first-contribution",
       "UPDATED": "2026-12-17",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32813",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32775"
     },
@@ -407,7 +327,7 @@
       "LABELS": "status: needs clarification",
       "UPDATED": "2026-12-13",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32800",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32776"
     },
@@ -423,8 +343,8 @@
       "LABELS": "New feature",
       "UPDATED": "2026-12-13",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @EwoutH 19d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @EwoutH 20d ago; no PR or activity since",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32467"
     },
     {
@@ -439,7 +359,7 @@
       "LABELS": "kind/feature, needs-triage",
       "UPDATED": "2026-12-19",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @AyoubManai01",
       "URL": "https://github.com/kubernetes/website/issues/60963"
     },
@@ -455,7 +375,7 @@
       "LABELS": "kind/feature",
       "UPDATED": "2026-05-13",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tektoncd/cli/issues/2849"
     },
@@ -471,7 +391,7 @@
       "LABELS": "kind/feature",
       "UPDATED": "2026-05-14",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tektoncd/cli/issues/2861"
     },
@@ -487,7 +407,7 @@
       "LABELS": "doc, help wanted, triaged",
       "UPDATED": "2026-11-21",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #6191",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/1875"
     },
@@ -503,8 +423,8 @@
       "LABELS": "effort/small, prio/medium, type/accessibility, hacktoberfest, good first issue",
       "UPDATED": "2026-11-24",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @nikunjmathur08 811d ago; no PR (last comment 38d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @nikunjmathur08 812d ago; no PR (last comment 39d ago)",
       "URL": "https://github.com/grafana/grafana/issues/67028"
     },
     {
@@ -519,8 +439,8 @@
       "LABELS": "effort/small, help wanted, prio/low, good first issue",
       "UPDATED": "2026-11-30",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @manish-9245 79d ago; no PR (last comment 32d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @manish-9245 80d ago; no PR (last comment 33d ago)",
       "URL": "https://github.com/grafana/grafana/issues/74382"
     },
     {
@@ -535,7 +455,7 @@
       "LABELS": "good first issue, dataframe, io, needs info",
       "UPDATED": "2026-05-21",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: needs info",
       "URL": "https://github.com/dask/dask/issues/3734"
     },
@@ -551,7 +471,7 @@
       "LABELS": "good first issue, documentation",
       "UPDATED": "2026-09-01",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12629",
       "URL": "https://github.com/dask/dask/issues/5610"
     },
@@ -567,8 +487,8 @@
       "LABELS": "bug, good first issue, help wanted, feature-request",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @riyashikanedunchezhian-lgtm (3d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @riyashikanedunchezhian-lgtm (4d ago)",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/1559"
     },
     {
@@ -583,8 +503,8 @@
       "LABELS": "type/bug, area/alerting, good first issue",
       "UPDATED": "2026-12-30",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Aparajith24 112d ago; no PR (last comment 2d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Aparajith24 113d ago; no PR (last comment 3d ago)",
       "URL": "https://github.com/grafana/grafana/issues/90447"
     },
     {
@@ -599,8 +519,8 @@
       "LABELS": "feature, good first issue",
       "UPDATED": "2026-11-06",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @zheng-guannan577 56d ago; no PR (last comment 56d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @zheng-guannan577 57d ago; no PR (last comment 57d ago)",
       "URL": "https://github.com/frictionlessdata/frictionless-py/issues/1474"
     },
     {
@@ -647,7 +567,7 @@
       "LABELS": "bug, help wanted",
       "UPDATED": "2026-11-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/4532"
     },
@@ -663,7 +583,7 @@
       "LABELS": "exporters, help wanted, specification",
       "UPDATED": "2026-12-01",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/3122"
     },
@@ -679,7 +599,7 @@
       "LABELS": "type/feature-request, help wanted, triage/needs-confirmation, team/grafana-dashboards",
       "UPDATED": "2026-12-14",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: triage/needs-confirmation",
       "URL": "https://github.com/grafana/grafana/issues/69836"
     },
@@ -695,7 +615,7 @@
       "LABELS": "type/feature-request, help wanted, area/panel/table, area/field/overrides, automated-triage",
       "UPDATED": "2026-12-11",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #141013",
       "URL": "https://github.com/grafana/grafana/issues/94826"
     },
@@ -711,8 +631,8 @@
       "LABELS": "general, good first issue",
       "UPDATED": "2026-12-28",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @jjadhav373 (4d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @jjadhav373 (5d ago)",
       "URL": "https://github.com/frictionlessdata/frictionless-py/issues/1575"
     },
     {
@@ -727,7 +647,7 @@
       "LABELS": "enhancement, good first issue, GUI, Python",
       "UPDATED": "2024-06-01",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/OSGeo/grass/issues/591"
     },
@@ -743,7 +663,7 @@
       "LABELS": "bug, help wanted, temporal",
       "UPDATED": "2026-12-16",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/OSGeo/grass/issues/2185"
     },
@@ -759,8 +679,8 @@
       "LABELS": "help wanted, python, enhancement, accepted, A-io",
       "UPDATED": "2026-08-19",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @ritchie46 888d ago; no PR (last comment 135d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @ritchie46 889d ago; no PR (last comment 135d ago)",
       "URL": "https://github.com/pola-rs/polars/issues/3520"
     },
     {
@@ -775,8 +695,8 @@
       "LABELS": "type/feature-request, area/panel/common, help wanted, prio/low, team/grafana-dashboards",
       "UPDATED": "2026-11-08",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @cliffpyles 505d ago; no PR (last comment 54d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @cliffpyles 506d ago; no PR (last comment 55d ago)",
       "URL": "https://github.com/grafana/grafana/issues/73434"
     },
     {
@@ -791,7 +711,7 @@
       "LABELS": "help wanted, feature-request",
       "UPDATED": "2022-02-26",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/2486"
     },
@@ -823,7 +743,7 @@
       "LABELS": "kind/feature",
       "UPDATED": "2026-05-14",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tektoncd/cli/issues/2860"
     },
@@ -839,7 +759,7 @@
       "LABELS": "kind/feature",
       "UPDATED": "2026-05-14",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tektoncd/cli/issues/2859"
     },
@@ -855,7 +775,7 @@
       "LABELS": "kind/feature",
       "UPDATED": "2026-05-14",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tektoncd/cli/issues/2852"
     },
@@ -871,7 +791,7 @@
       "LABELS": "kind/bug",
       "UPDATED": "2026-06-05",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tektoncd/cli/issues/2895"
     },
@@ -887,7 +807,7 @@
       "LABELS": "kind/bug",
       "UPDATED": "2026-06-05",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tektoncd/cli/issues/2894"
     },
@@ -903,8 +823,8 @@
       "LABELS": "help wanted, triaged",
       "UPDATED": "2023-02-04",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @lzchen 2051d ago; no PR (last comment 2039d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @lzchen 2052d ago; no PR (last comment 2040d ago)",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/985"
     },
     {
@@ -919,7 +839,7 @@
       "LABELS": "help wanted, feature-request",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/3481"
     },
@@ -935,7 +855,7 @@
       "LABELS": "general, help wanted",
       "UPDATED": "2023-11-22",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/frictionlessdata/frictionless-py/issues/1600"
     },
@@ -951,7 +871,7 @@
       "LABELS": "bug, help wanted",
       "UPDATED": "2024-02-24",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/OSGeo/grass/issues/3449"
     },
@@ -965,10 +885,10 @@
       "ISSUE_NUM": "#3706",
       "TITLE": "Application freezes up after X amount of transactions when running two TracerProviders",
       "LABELS": "bug, help wanted",
-      "UPDATED": "2024-03-20",
-      "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Clean & unclaimed",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Taken",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @SankalpPandey-56 (0d ago)",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/3706"
     },
     {
@@ -983,7 +903,7 @@
       "LABELS": "help wanted, CI, C",
       "UPDATED": "2024-08-12",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #8622",
       "URL": "https://github.com/OSGeo/grass/issues/3406"
     },
@@ -1047,8 +967,8 @@
       "LABELS": "good first issue, Linking and Navigating",
       "UPDATED": "2026-09-01",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Prasad-JB 509d ago; no PR (last comment 122d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Prasad-JB 510d ago; no PR (last comment 123d ago)",
       "URL": "https://github.com/vercel/next.js/issues/16660"
     },
     {
@@ -1063,7 +983,7 @@
       "LABELS": "help wanted, component/service discovery, priority/P3, kind/feature",
       "UPDATED": "2026-12-06",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/prometheus/prometheus/issues/13140"
     },
@@ -1079,7 +999,7 @@
       "LABELS": "contributions welcome",
       "UPDATED": "2026-12-13",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/jart/cosmopolitan/issues/1479"
     },
@@ -1095,7 +1015,7 @@
       "LABELS": "bug",
       "UPDATED": "2026-12-24",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12515",
       "URL": "https://github.com/sktime/sktime/issues/12513"
     },
@@ -1111,7 +1031,7 @@
       "LABELS": "",
       "UPDATED": "2026-12-24",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12518",
       "URL": "https://github.com/sktime/sktime/issues/12512"
     },
@@ -1143,7 +1063,7 @@
       "LABELS": "priority/awaiting-more-evidence, needs-triage",
       "UPDATED": "2026-12-24",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: priority/awaiting-more-evidence",
       "URL": "https://github.com/kubernetes/website/issues/62098"
     },
@@ -1159,7 +1079,7 @@
       "LABELS": "GUI: MacOSX, status: needs comment/discussion",
       "UPDATED": "2026-12-23",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: status: needs comment/discussion",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32843"
     },
@@ -1175,7 +1095,7 @@
       "LABELS": "status: confirmed bug, API: consistency, topic: images, status: inactive, keep",
       "UPDATED": "2026-12-22",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/matplotlib/matplotlib/issues/17046"
     },
@@ -1191,7 +1111,7 @@
       "LABELS": "area/web-development, needs-triage",
       "UPDATED": "2026-12-22",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #63543",
       "URL": "https://github.com/kubernetes/website/issues/61779"
     },
@@ -1207,7 +1127,7 @@
       "LABELS": "kind/feature, lifecycle/frozen, area/web-development, triage/accepted",
       "UPDATED": "2026-12-21",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: lifecycle/frozen",
       "URL": "https://github.com/kubernetes/website/issues/41171"
     },
@@ -1223,7 +1143,7 @@
       "LABELS": "kind/feature, lifecycle/stale, needs-triage",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #63500",
       "URL": "https://github.com/kubernetes/website/issues/57278"
     },
@@ -1239,7 +1159,7 @@
       "LABELS": "backend: ipympl, first-contribution",
       "UPDATED": "2026-12-19",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/matplotlib/matplotlib/issues/31809"
     },
@@ -1255,7 +1175,7 @@
       "LABELS": "OS: Apple, GUI: MacOSX",
       "UPDATED": "2027-01-01",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32176"
     },
@@ -1271,7 +1191,7 @@
       "LABELS": "kind/feature",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @sakshamgoyal01",
       "URL": "https://github.com/tektoncd/cli/issues/3503"
     },
@@ -1287,8 +1207,8 @@
       "LABELS": "Performance, help wanted, module:cluster",
       "UPDATED": "2026-12-26",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @trabbart 2620d ago; no PR (last comment 6d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @trabbart 2621d ago; no PR (last comment 7d ago)",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/12442"
     },
     {
@@ -1303,8 +1223,8 @@
       "LABELS": "Moderate, help wanted, module:neural_network",
       "UPDATED": "2026-12-23",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @floattheboat 297d ago; no PR (last comment 9d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @floattheboat 298d ago; no PR (last comment 10d ago)",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/12505"
     },
     {
@@ -1319,7 +1239,7 @@
       "LABELS": "bug, help wanted, won't fix, checkpointing, environment: slurm",
       "UPDATED": "2026-12-06",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: won't fix",
       "URL": "https://github.com/Lightning-AI/pytorch-lightning/issues/6205"
     },
@@ -1335,7 +1255,7 @@
       "LABELS": "enhancement, P3, v2, help wanted, needs decision",
       "UPDATED": "2026-12-29",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: needs decision",
       "URL": "https://github.com/modelcontextprotocol/typescript-sdk/issues/1160"
     },
@@ -1351,7 +1271,7 @@
       "LABELS": "bug, help wanted, distributed, repro needed, ver: 2.4.x",
       "UPDATED": "2026-11-27",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: repro needed",
       "URL": "https://github.com/Lightning-AI/pytorch-lightning/issues/20832"
     },
@@ -1367,7 +1287,7 @@
       "LABELS": "good first issue, question, auth, enhancement, P2",
       "UPDATED": "2027-01-01",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: needs decision",
       "URL": "https://github.com/modelcontextprotocol/python-sdk/issues/1335"
     },
@@ -1383,7 +1303,7 @@
       "LABELS": "good first issue, enhancement, P2, needs decision",
       "UPDATED": "2026-11-06",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: needs decision",
       "URL": "https://github.com/modelcontextprotocol/python-sdk/issues/226"
     },
@@ -1399,7 +1319,7 @@
       "LABELS": "help wanted, proj-agentchat",
       "UPDATED": "2026-09-01",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Issue locked",
       "URL": "https://github.com/microsoft/autogen/issues/5965"
     },
@@ -1415,7 +1335,7 @@
       "LABELS": "help wanted, 0.2, needs-triage",
       "UPDATED": "2026-08-24",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Issue locked",
       "URL": "https://github.com/microsoft/autogen/issues/2487"
     },
@@ -1431,7 +1351,7 @@
       "LABELS": "enhancement, server, needs:triage, lang:python",
       "UPDATED": "2026-12-27",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: needs:triage",
       "URL": "https://github.com/PrefectHQ/fastmcp/issues/7778"
     },
@@ -1463,7 +1383,7 @@
       "LABELS": "Bug, help wanted, module:ensemble, Needs Reproducible Code",
       "UPDATED": "2026-12-31",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: Needs Reproducible Code",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/8409"
     },
@@ -1479,7 +1399,7 @@
       "LABELS": "Bug, help wanted, module:decomposition, Needs Reproducible Code",
       "UPDATED": "2026-12-29",
       "STATUS": "Blocked",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Label: Needs Reproducible Code",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/6777"
     },
@@ -1527,7 +1447,7 @@
       "LABELS": "help wanted, component/tsdb",
       "UPDATED": "2026-12-23",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/prometheus/prometheus/issues/11964"
     },
@@ -1543,7 +1463,7 @@
       "LABELS": "help wanted, priority/Pmaybe, component/promql, not-as-easy-as-it-looks, kind/feature",
       "UPDATED": "2026-12-20",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/prometheus/prometheus/issues/9850"
     },
@@ -1559,8 +1479,8 @@
       "LABELS": "type/bug, help wanted, area/panel/stat, internal",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @jeeva-m-21 (2d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @jeeva-m-21 (3d ago)",
       "URL": "https://github.com/grafana/grafana/issues/140454"
     },
     {
@@ -1575,7 +1495,7 @@
       "LABELS": "type/bug, help wanted, area/panel/stat, internal",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/grafana/grafana/issues/140455"
     },
@@ -1591,8 +1511,8 @@
       "LABELS": "",
       "UPDATED": "2026-12-24",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @kavyansh-1 22d ago; no PR (last comment 8d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @kavyansh-1 23d ago; no PR (last comment 9d ago)",
       "URL": "https://github.com/sktime/sktime/issues/12186"
     },
     {
@@ -1607,8 +1527,8 @@
       "LABELS": "New feature, first-contribution",
       "UPDATED": "2026-12-19",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @story645 18d ago; no PR (last comment 13d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @story645 19d ago; no PR (last comment 14d ago)",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32781"
     },
     {
@@ -1623,8 +1543,8 @@
       "LABELS": "kind/bug",
       "UPDATED": "2026-10-06",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Rohit-Solanki1890 87d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Rohit-Solanki1890 88d ago; no PR or activity since",
       "URL": "https://github.com/tektoncd/cli/issues/3266"
     },
     {
@@ -1639,7 +1559,7 @@
       "LABELS": "kind/feature",
       "UPDATED": "2026-06-08",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tektoncd/cli/issues/2896"
     },
@@ -1655,8 +1575,8 @@
       "LABELS": "good first issue, help wanted, contributions-welcome",
       "UPDATED": "2026-12-29",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @gurinderpreetbrraich-cyber 46d ago; no PR (last comment 3d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @gurinderpreetbrraich-cyber 47d ago; no PR (last comment 4d ago)",
       "URL": "https://github.com/huggingface/peft/issues/2310"
     },
     {
@@ -1671,8 +1591,8 @@
       "LABELS": "bug, good first issue, ready for work, P3",
       "UPDATED": "2026-12-23",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @gangrenboqe 23d ago; no PR (last comment 9d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @gangrenboqe 24d ago; no PR (last comment 10d ago)",
       "URL": "https://github.com/modelcontextprotocol/python-sdk/issues/156"
     },
     {
@@ -1687,8 +1607,8 @@
       "LABELS": "help wanted, not-as-easy-as-it-looks, component/wal",
       "UPDATED": "2026-12-14",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @nemobis 18d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @nemobis 19d ago; no PR or activity since",
       "URL": "https://github.com/prometheus/prometheus/issues/10750"
     },
     {
@@ -1703,8 +1623,8 @@
       "LABELS": "good first issue",
       "UPDATED": "2026-11-23",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @AnujVerma1 39d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @AnujVerma1 40d ago; no PR or activity since",
       "URL": "https://github.com/run-llama/llama_index/issues/24363"
     },
     {
@@ -1719,8 +1639,8 @@
       "LABELS": "enhancement, maintainer, help wanted, internal",
       "UPDATED": "2026-11-16",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @tkbeheranc 46d ago; no PR (last comment 46d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @tkbeheranc 47d ago; no PR (last comment 46d ago)",
       "URL": "https://github.com/langchain-ai/langgraph/issues/2555"
     },
     {
@@ -1735,8 +1655,8 @@
       "LABELS": "enhancement, feature request",
       "UPDATED": "2026-12-28",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @MuhammadWaqas5775 (4d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @MuhammadWaqas5775 (5d ago)",
       "URL": "https://github.com/Mintplex-Labs/anything-llm/issues/6396"
     },
     {
@@ -1751,7 +1671,7 @@
       "LABELS": "enhancement, CLI, hooks",
       "UPDATED": "2026-12-25",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/openai/codex/issues/34836"
     },
@@ -1767,8 +1687,8 @@
       "LABELS": "Bug, help wanted, module:linear_model",
       "UPDATED": "2026-12-23",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @jnothman 3419d ago; no PR (last comment 9d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @jnothman 3420d ago; no PR (last comment 10d ago)",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/9603"
     },
     {
@@ -1783,7 +1703,7 @@
       "LABELS": "API, help wanted, module:feature_extraction",
       "UPDATED": "2026-12-23",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #35867",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/14559"
     },
@@ -1831,8 +1751,8 @@
       "LABELS": "area/alerting, good first issue, internal",
       "UPDATED": "2026-12-22",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Nishant-S-Bhardwaj 76d ago; no PR (last comment 10d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Nishant-S-Bhardwaj 77d ago; no PR (last comment 11d ago)",
       "URL": "https://github.com/grafana/grafana/issues/100059"
     },
     {
@@ -1845,9 +1765,9 @@
       "ISSUE_NUM": "#12816",
       "TITLE": "[Feature Request]: Resume the TX backoff after a received frame instead of re-drawing it",
       "LABELS": "first-contribution",
-      "UPDATED": "2026-12-29",
+      "UPDATED": "2027-01-02",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #88",
       "URL": "https://github.com/meshtastic/firmware/issues/12816"
     },
@@ -1863,8 +1783,8 @@
       "LABELS": "bug, help wanted",
       "UPDATED": "2026-12-11",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Samyra312007 21d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Samyra312007 22d ago; no PR or activity since",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/3786"
     },
     {
@@ -1879,8 +1799,8 @@
       "LABELS": "04 - Documentation, sprintable",
       "UPDATED": "2026-07-10",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @abheetsharma09 175d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @abheetsharma09 176d ago; no PR or activity since",
       "URL": "https://github.com/numpy/numpy/issues/15859"
     },
     {
@@ -1894,9 +1814,9 @@
       "TITLE": "DOC: how to find your way in the code, for instance the dot function",
       "LABELS": "04 - Documentation, component: numpy._core, sprintable",
       "UPDATED": "2026-12-25",
-      "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @SanishDalvi (7d ago)",
+      "STATUS": "Takeover Candidate",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @SanishDalvi 8d ago; no PR or activity since",
       "URL": "https://github.com/numpy/numpy/issues/15567"
     },
     {
@@ -1911,8 +1831,8 @@
       "LABELS": "stat:contributions welcome, type:feature, awaiting-pr-review",
       "UPDATED": "2026-11-16",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @fbadine 596d ago; no PR (last comment 388d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @fbadine 596d ago; no PR (last comment 389d ago)",
       "URL": "https://github.com/keras-team/keras/issues/19571"
     },
     {
@@ -1927,7 +1847,7 @@
       "LABELS": "trainer, Feature request, contributions-welcome",
       "UPDATED": "2026-10-27",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/huggingface/transformers/issues/43595"
     },
@@ -1943,8 +1863,8 @@
       "LABELS": "Feature request, Good Difficult Issue, Quantization, contributions-welcome, Mixture of Experts",
       "UPDATED": "2027-01-01",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @gan3sh500 (1d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @gan3sh500 (2d ago)",
       "URL": "https://github.com/huggingface/transformers/issues/40170"
     },
     {
@@ -1959,7 +1879,7 @@
       "LABELS": "Bug, IO JSON, Arrow",
       "UPDATED": "2026-12-26",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @joshuaswanson",
       "URL": "https://github.com/pandas-dev/pandas/issues/65034"
     },
@@ -2007,8 +1927,8 @@
       "LABELS": "00 - Bug, sprintable",
       "UPDATED": "2025-10-10",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @GermnGodoy 448d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @GermnGodoy 449d ago; no PR or activity since",
       "URL": "https://github.com/numpy/numpy/issues/21532"
     },
     {
@@ -2023,7 +1943,7 @@
       "LABELS": "01 - Enhancement, sprintable",
       "UPDATED": "2023-07-23",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/numpy/numpy/issues/21164"
     },
@@ -2087,7 +2007,7 @@
       "LABELS": "Nested Data, Reduction Operations",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @Sayak-halder",
       "URL": "https://github.com/pandas-dev/pandas/issues/71476"
     },
@@ -2103,7 +2023,7 @@
       "LABELS": "Bug, Reshaping, MultiIndex",
       "UPDATED": "2026-12-24",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #73432",
       "URL": "https://github.com/pandas-dev/pandas/issues/49516"
     },
@@ -2135,7 +2055,7 @@
       "LABELS": "bug, module:forecasting",
       "UPDATED": "2026-12-25",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/6230"
     },
@@ -2151,7 +2071,7 @@
       "LABELS": "bug",
       "UPDATED": "2026-12-25",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #11413",
       "URL": "https://github.com/sktime/sktime/issues/11408"
     },
@@ -2167,7 +2087,7 @@
       "LABELS": "bug",
       "UPDATED": "2026-12-24",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12505",
       "URL": "https://github.com/sktime/sktime/issues/12496"
     },
@@ -2183,7 +2103,7 @@
       "LABELS": "topic: typing",
       "UPDATED": "2026-12-25",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32140",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32157"
     },
@@ -2199,7 +2119,7 @@
       "LABELS": "topic: plotting methods",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32847",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32846"
     },
@@ -2215,7 +2135,7 @@
       "LABELS": "",
       "UPDATED": "2026-12-27",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32842",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32841"
     },
@@ -2231,7 +2151,7 @@
       "LABELS": "topic: contour",
       "UPDATED": "2026-12-22",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32826",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32820"
     },
@@ -2247,7 +2167,7 @@
       "LABELS": "topic: pickle",
       "UPDATED": "2026-12-28",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32836",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32835"
     },
@@ -2263,7 +2183,7 @@
       "LABELS": "OS: Apple, GUI: MacOSX",
       "UPDATED": "2026-12-21",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #31937",
       "URL": "https://github.com/matplotlib/matplotlib/issues/31899"
     },
@@ -2279,7 +2199,7 @@
       "LABELS": "topic: mpl_toolkit",
       "UPDATED": "2026-12-19",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32823",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32814"
     },
@@ -2295,7 +2215,7 @@
       "LABELS": "good first issue",
       "UPDATED": "2026-12-15",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #23684",
       "URL": "https://github.com/run-llama/llama_index/issues/23683"
     },
@@ -2311,7 +2231,7 @@
       "LABELS": "good first issue, docs, priority: 1",
       "UPDATED": "2026-12-14",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #21536",
       "URL": "https://github.com/Lightning-AI/pytorch-lightning/issues/12119"
     },
@@ -2327,7 +2247,7 @@
       "LABELS": "enhancement, good first issue, triage",
       "UPDATED": "2026-12-13",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #23312",
       "URL": "https://github.com/run-llama/llama_index/issues/23246"
     },
@@ -2343,7 +2263,7 @@
       "LABELS": "feature, help wanted, good first issue, data handling",
       "UPDATED": "2026-12-11",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #21546",
       "URL": "https://github.com/Lightning-AI/pytorch-lightning/issues/5965"
     },
@@ -2359,7 +2279,7 @@
       "LABELS": "help wanted, good first issue, feature request, keep-open, multi-modality",
       "UPDATED": "2026-12-09",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #46126",
       "URL": "https://github.com/vllm-project/vllm/issues/25750"
     },
@@ -2375,7 +2295,7 @@
       "LABELS": "bug, good first issue, P3, v2, v1",
       "UPDATED": "2026-12-03",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #2662",
       "URL": "https://github.com/modelcontextprotocol/typescript-sdk/issues/2661"
     },
@@ -2391,7 +2311,7 @@
       "LABELS": "documentation, help wanted, good first issue, no-issue-activity, llm-generated",
       "UPDATED": "2027-01-01",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #8074",
       "URL": "https://github.com/crewAIInc/crewAI/issues/8070"
     },
@@ -2405,9 +2325,9 @@
       "ISSUE_NUM": "#38175",
       "TITLE": "[RFC]: Support ViT Full CUDA Graph (Tracker)",
       "LABELS": "help wanted, RFC, multi-modality, kimi",
-      "UPDATED": "2027-01-01",
+      "UPDATED": "2027-01-02",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #44394",
       "URL": "https://github.com/vllm-project/vllm/issues/38175"
     },
@@ -2423,7 +2343,7 @@
       "LABELS": "Moderate, help wanted, module:feature_extraction",
       "UPDATED": "2026-12-24",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #35643",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/9390"
     },
@@ -2439,7 +2359,7 @@
       "LABELS": "contributions-welcome",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #50785",
       "URL": "https://github.com/huggingface/transformers/issues/51303"
     },
@@ -2455,7 +2375,7 @@
       "LABELS": "contributions-welcome",
       "UPDATED": "2026-12-16",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #50785",
       "URL": "https://github.com/huggingface/transformers/issues/51305"
     },
@@ -2471,7 +2391,7 @@
       "LABELS": "good first issue, array",
       "UPDATED": "2026-12-13",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #10016",
       "URL": "https://github.com/dask/dask/issues/4855"
     },
@@ -2487,7 +2407,7 @@
       "LABELS": "good first issue, dataframe",
       "UPDATED": "2026-12-12",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #10923",
       "URL": "https://github.com/dask/dask/issues/1259"
     },
@@ -2503,7 +2423,7 @@
       "LABELS": "enhancement, good first issue, triage",
       "UPDATED": "2026-12-07",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #24900",
       "URL": "https://github.com/run-llama/llama_index/issues/24686"
     },
@@ -2519,7 +2439,7 @@
       "LABELS": "kind/enhancement, good first issue, area/panel/flame-graph, internal",
       "UPDATED": "2026-12-22",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #137273",
       "URL": "https://github.com/grafana/grafana/issues/110677"
     },
@@ -2551,7 +2471,7 @@
       "LABELS": "bug, help wanted, logger, logger: tensorboard, ver: 2.0.x",
       "UPDATED": "2026-12-10",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #22344",
       "URL": "https://github.com/Lightning-AI/pytorch-lightning/issues/17601"
     },
@@ -2567,7 +2487,7 @@
       "LABELS": "help wanted, feature request",
       "UPDATED": "2026-12-09",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #45558",
       "URL": "https://github.com/vllm-project/vllm/issues/40004"
     },
@@ -2583,7 +2503,7 @@
       "LABELS": "contributions-welcome",
       "UPDATED": "2026-12-26",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #50785",
       "URL": "https://github.com/huggingface/transformers/issues/51304"
     },
@@ -2599,7 +2519,7 @@
       "LABELS": "help wanted, feature request",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open draft PR #33745",
       "URL": "https://github.com/vllm-project/vllm/issues/33702"
     },
@@ -2615,7 +2535,7 @@
       "LABELS": "feature-request, help wanted, no-issue-activity, llm-generated, student-project",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #8477",
       "URL": "https://github.com/crewAIInc/crewAI/issues/8007"
     },
@@ -2631,7 +2551,7 @@
       "LABELS": "feature-request, help wanted, llm-generated, student-project, difficulty:hard",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #8095",
       "URL": "https://github.com/crewAIInc/crewAI/issues/8065"
     },
@@ -2647,7 +2567,7 @@
       "LABELS": "documentation, enhancement, good first issue, P3, v2",
       "UPDATED": "2026-11-24",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #2727",
       "URL": "https://github.com/modelcontextprotocol/typescript-sdk/issues/2627"
     },
@@ -2663,7 +2583,7 @@
       "LABELS": "bug, good first issue, triage",
       "UPDATED": "2026-11-23",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #23365",
       "URL": "https://github.com/run-llama/llama_index/issues/23339"
     },
@@ -2679,7 +2599,7 @@
       "LABELS": "enhancement, good first issue, priority: low",
       "UPDATED": "2026-10-23",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #7290",
       "URL": "https://github.com/agno-agi/agno/issues/7293"
     },
@@ -2695,7 +2615,7 @@
       "LABELS": "type/bug, area/alerting, area/backend, good first issue, automated-triage",
       "UPDATED": "2026-12-04",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #137640",
       "URL": "https://github.com/grafana/grafana/issues/116074"
     },
@@ -2711,7 +2631,7 @@
       "LABELS": "help wanted, module:test-suite",
       "UPDATED": "2026-12-26",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #35837",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/12967"
     },
@@ -2727,7 +2647,7 @@
       "LABELS": "",
       "UPDATED": "2026-12-25",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12553",
       "URL": "https://github.com/sktime/sktime/issues/12532"
     },
@@ -2743,7 +2663,7 @@
       "LABELS": "type/feature, status/accepted",
       "UPDATED": "2026-12-26",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @ahmersohail00",
       "URL": "https://github.com/microsoft/apm/issues/7668"
     },
@@ -2759,7 +2679,7 @@
       "LABELS": "Deprecate",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/pandas-dev/pandas/issues/56596"
     },
@@ -2775,7 +2695,7 @@
       "LABELS": "Enhancement, Testing, Error Reporting",
       "UPDATED": "2026-12-28",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @hasanrashid",
       "URL": "https://github.com/pandas-dev/pandas/issues/39967"
     },
@@ -2789,10 +2709,10 @@
       "ISSUE_NUM": "#42",
       "TITLE": "Create a validating webhook to validate resources before they are applied",
       "LABELS": "enhancement, good first issue, planned, team:library-maintainers",
-      "UPDATED": "2027-01-01",
+      "UPDATED": "2027-01-02",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @LeonxLJX 50d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @LeonxLJX 51d ago; no PR or activity since",
       "URL": "https://github.com/padok-team/burrito/issues/42"
     },
     {
@@ -2805,10 +2725,10 @@
       "ISSUE_NUM": "#442",
       "TITLE": "Add support for bitbucket",
       "LABELS": "good first issue, Size: S, team:library-maintainers",
-      "UPDATED": "2027-01-01",
+      "UPDATED": "2027-01-02",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @devopsmash 29d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @devopsmash 30d ago; no PR or activity since",
       "URL": "https://github.com/padok-team/burrito/issues/442"
     },
     {
@@ -2887,7 +2807,7 @@
       "LABELS": "enhancement, sharding, Contributions welcome",
       "UPDATED": "2026-12-25",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #56573",
       "URL": "https://github.com/openxla/xla/issues/53954"
     },
@@ -2903,8 +2823,8 @@
       "LABELS": "Enhancement, help wanted, module:cluster",
       "UPDATED": "2026-12-16",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Bravim-Ketan-Purohit 16d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Bravim-Ketan-Purohit 17d ago; no PR or activity since",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/14947"
     },
     {
@@ -2919,7 +2839,7 @@
       "LABELS": "bug, module:transformations",
       "UPDATED": "2026-12-26",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12653",
       "URL": "https://github.com/sktime/sktime/issues/3787"
     },
@@ -2935,7 +2855,7 @@
       "LABELS": "enhancement, help wanted, good first issue, light complexity",
       "UPDATED": "2023-07-10",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/manuel12/fluent-css/issues/32"
     },
@@ -2951,8 +2871,8 @@
       "LABELS": "good first issue, m: Plugins, pd: Need design, eh: Feature, Roadmap",
       "UPDATED": "2026-12-26",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @huige66631 157d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @huige66631 158d ago; no PR or activity since",
       "URL": "https://github.com/langbot-app/LangBot/issues/2229"
     },
     {
@@ -2967,8 +2887,8 @@
       "LABELS": "kind/enhancement, good first issue, area/docs, contribex, area/docs-v1",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @sheraz61 (5d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @sheraz61 (6d ago)",
       "URL": "https://github.com/pipe-cd/pipecd/issues/7895"
     },
     {
@@ -2983,7 +2903,7 @@
       "LABELS": "bug, good first issue",
       "UPDATED": "2026-12-26",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/Paca-AI/paca/issues/1182"
     },
@@ -3015,7 +2935,7 @@
       "LABELS": "Enhancement, Visualization",
       "UPDATED": "2026-12-26",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @Chaudhary-Abdul-Moiz",
       "URL": "https://github.com/pandas-dev/pandas/issues/54204"
     },
@@ -3063,7 +2983,7 @@
       "LABELS": "good first issue, 3.14",
       "UPDATED": "2026-12-31",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @yordanzd",
       "URL": "https://github.com/python/python-docs-es/issues/3686"
     },
@@ -3111,8 +3031,8 @@
       "LABELS": "kind/bug, good first issue, area/pipectl",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Loogze (3d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Loogze (4d ago)",
       "URL": "https://github.com/pipe-cd/pipecd/issues/7872"
     },
     {
@@ -3127,8 +3047,8 @@
       "LABELS": "good first issue",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Nikhil162004 (2d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Nikhil162004 (3d ago)",
       "URL": "https://github.com/precogly/precogly/issues/266"
     },
     {
@@ -3157,10 +3077,10 @@
       "ISSUE_NUM": "#36374",
       "TITLE": "[good first issue, hacktoberfest] \u26e9\ufe0f Add new Japanese Proverb 260 (good-first-issue)",
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
-      "UPDATED": "2026-12-30",
-      "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Assigned to @tusharrr5",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Closed",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Issue closed on GitHub",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36374"
     },
     {
@@ -3175,8 +3095,8 @@
       "LABELS": "bug, good first issue, area:tools",
       "UPDATED": "2026-12-27",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @naresh-1024 (5d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @naresh-1024 (6d ago)",
       "URL": "https://github.com/Nano-Collective/nanocoder/issues/2448"
     },
     {
@@ -3239,8 +3159,8 @@
       "LABELS": "enhancement, good first issue, backend, frontend",
       "UPDATED": "2026-12-04",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @yaqubadesola 206d ago; no PR (last comment 28d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @yaqubadesola 207d ago; no PR (last comment 29d ago)",
       "URL": "https://github.com/future-agi/future-agi/issues/576"
     },
     {
@@ -3255,8 +3175,8 @@
       "LABELS": "enhancement, good first issue",
       "UPDATED": "2026-12-04",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Tosinibikunle 218d ago; no PR (last comment 28d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Tosinibikunle 219d ago; no PR (last comment 29d ago)",
       "URL": "https://github.com/future-agi/future-agi/issues/571"
     },
     {
@@ -3287,8 +3207,8 @@
       "LABELS": "enhancement, help wanted, area:kernel, in progress, priority:P3",
       "UPDATED": "2026-12-24",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @thocsmith 17d ago; no PR (last comment 8d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @thocsmith 18d ago; no PR (last comment 9d ago)",
       "URL": "https://github.com/tangency-labs/solidcraft/issues/13827"
     },
     {
@@ -3303,8 +3223,8 @@
       "LABELS": "enhancement, help wanted, question, priority:P3, area:assemblies",
       "UPDATED": "2026-12-29",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @selun3 64d ago; no PR (last comment 3d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @selun3 65d ago; no PR (last comment 3d ago)",
       "URL": "https://github.com/tangency-labs/solidcraft/issues/8715"
     },
     {
@@ -3351,7 +3271,7 @@
       "LABELS": "enhancement, area: hermes, area: docs",
       "UPDATED": "2026-12-26",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/EschatiaLabs/localdive/issues/158"
     },
@@ -3399,8 +3319,8 @@
       "LABELS": "good first issue, module: lint, triaged, enhancement, better-engineering",
       "UPDATED": "2026-12-26",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @RohanIyer136 105d ago; no PR (last comment 6d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @RohanIyer136 106d ago; no PR (last comment 7d ago)",
       "URL": "https://github.com/pytorch/pytorch/issues/106571"
     },
     {
@@ -3415,8 +3335,8 @@
       "LABELS": "good first issue, docs",
       "UPDATED": "2026-12-26",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Madhur-7568 183d ago; no PR (last comment 182d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Madhur-7568 183d ago; no PR (last comment 183d ago)",
       "URL": "https://github.com/python-trio/trio/issues/3221"
     },
     {
@@ -3447,7 +3367,7 @@
       "LABELS": "good first issue, enhancement",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/foxcpp/maddy/issues/440"
     },
@@ -3461,10 +3381,10 @@
       "ISSUE_NUM": "#36389",
       "TITLE": "[good first issue, hacktoberfest] \ud83c\udf8f Add new Video Game Quote 766 (good-first-issue)",
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
-      "UPDATED": "2026-12-30",
-      "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Assigned to @Antrojenifer",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Closed",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Issue closed on GitHub",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36389"
     },
     {
@@ -3511,7 +3431,7 @@
       "LABELS": "enhancement, help wanted, gfql, ai-friendly, performance",
       "UPDATED": "2026-12-26",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open draft PR #3118",
       "URL": "https://github.com/graphistry/pygraphistry/issues/3115"
     },
@@ -3527,7 +3447,7 @@
       "LABELS": "enhancement, help wanted, gfql, ai-friendly, performance",
       "UPDATED": "2026-12-26",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open draft PR #3117",
       "URL": "https://github.com/graphistry/pygraphistry/issues/3114"
     },
@@ -3543,7 +3463,7 @@
       "LABELS": "enhancement, area:mcp",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/anthropics/claude-code/issues/116736"
     },
@@ -3559,7 +3479,7 @@
       "LABELS": "enhancement",
       "UPDATED": "2026-12-26",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/ThinkFlowLab/openSkydive/issues/758"
     },
@@ -3591,7 +3511,7 @@
       "LABELS": "enhancement, rendering",
       "UPDATED": "2026-12-26",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/jasonsutter87/sketchcraft/issues/993"
     },
@@ -3607,7 +3527,7 @@
       "LABELS": "bug",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks/issues/333"
     },
@@ -3655,7 +3575,7 @@
       "LABELS": "bug",
       "UPDATED": "2026-12-27",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12587",
       "URL": "https://github.com/sktime/sktime/issues/12582"
     },
@@ -3671,7 +3591,7 @@
       "LABELS": "bug, module:forecasting",
       "UPDATED": "2026-12-27",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12666",
       "URL": "https://github.com/sktime/sktime/issues/3201"
     },
@@ -3687,7 +3607,7 @@
       "LABELS": "enhancement, module:metrics&benchmarking, module:splitters&resamplers",
       "UPDATED": "2026-12-26",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/8063"
     },
@@ -3703,7 +3623,7 @@
       "LABELS": "API design, documentation, module:forecasting, enhancement",
       "UPDATED": "2026-12-26",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Claimed by @fkiraly 888d ago; no PR (last comment 6d ago)",
       "URL": "https://github.com/sktime/sktime/issues/2402"
     },
@@ -3717,10 +3637,10 @@
       "ISSUE_NUM": "#14468",
       "TITLE": "Support Mini-Batch gradient descent",
       "LABELS": "New Feature, Moderate, help wanted, module:linear_model",
-      "UPDATED": "2026-12-28",
+      "UPDATED": "2027-01-02",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @floattheboat 297d ago; no PR (last comment 4d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @floattheboat 298d ago; no PR (last comment 0d ago)",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/14468"
     },
     {
@@ -3735,7 +3655,7 @@
       "LABELS": "enhancement, area:2d, source:agent, effort:high, P4",
       "UPDATED": "2026-12-27",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/NeoTech/Camcraft/issues/4578"
     },
@@ -3751,8 +3671,8 @@
       "LABELS": "enhancement, P2, area:2d, source:agent, effort:max",
       "UPDATED": "2026-12-27",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @NeoTech 34d ago; no PR (last comment 8d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @NeoTech 35d ago; no PR (last comment 8d ago)",
       "URL": "https://github.com/NeoTech/Camcraft/issues/4023"
     },
     {
@@ -3799,7 +3719,7 @@
       "LABELS": "bug, good first issue, unapproved, test",
       "UPDATED": "2026-12-27",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/PalisadoesFoundation/talawa-admin/issues/7630"
     },
@@ -3863,7 +3783,7 @@
       "LABELS": "kind/enhancement, help wanted, component/ui, kind/epic, area/ux",
       "UPDATED": "2026-12-31",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #27250",
       "URL": "https://github.com/meshery/meshery/issues/27147"
     },
@@ -3879,7 +3799,7 @@
       "LABELS": "enhancement, help wanted",
       "UPDATED": "2026-12-28",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/tianma-if/edgeever/issues/873"
     },
@@ -3895,7 +3815,7 @@
       "LABELS": "bug, first-contribution, triage",
       "UPDATED": "2026-12-27",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/meshtastic/firmware/issues/12840"
     },
@@ -3909,9 +3829,9 @@
       "ISSUE_NUM": "#12837",
       "TITLE": "wio 1pro tracker. The screen is black even when turned on.",
       "LABELS": "first-contribution",
-      "UPDATED": "2026-12-27",
+      "UPDATED": "2027-01-02",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/meshtastic/firmware/issues/12837"
     },
@@ -3959,7 +3879,7 @@
       "LABELS": "Enhancement, Typing, Closing Candidate",
       "UPDATED": "2026-12-28",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/pandas-dev/pandas/issues/39813"
     },
@@ -3975,7 +3895,7 @@
       "LABELS": "Bug, Missing-data, IO HDF5",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @aayushalayla",
       "URL": "https://github.com/pandas-dev/pandas/issues/67065"
     },
@@ -3991,7 +3911,7 @@
       "LABELS": "Bug, IO SQL, MultiIndex",
       "UPDATED": "2026-12-28",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #73379",
       "URL": "https://github.com/pandas-dev/pandas/issues/59111"
     },
@@ -4007,7 +3927,7 @@
       "LABELS": "Enhancement, Missing-data, Reshaping",
       "UPDATED": "2026-12-31",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @aaditya-panik",
       "URL": "https://github.com/pandas-dev/pandas/issues/59137"
     },
@@ -4023,8 +3943,8 @@
       "LABELS": "Bug, Testing, Needs Tests",
       "UPDATED": "2026-12-28",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Emam2006 97d ago; no PR (last comment 4d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Emam2006 98d ago; no PR (last comment 5d ago)",
       "URL": "https://github.com/pandas-dev/pandas/issues/56132"
     },
     {
@@ -4039,7 +3959,7 @@
       "LABELS": "bug",
       "UPDATED": "2026-12-28",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12614",
       "URL": "https://github.com/sktime/sktime/issues/12606"
     },
@@ -4055,8 +3975,8 @@
       "LABELS": "bug, module:base-framework",
       "UPDATED": "2026-12-27",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @fkiraly 672d ago; no PR (last comment 4d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @fkiraly 673d ago; no PR (last comment 5d ago)",
       "URL": "https://github.com/sktime/sktime/issues/7906"
     },
     {
@@ -4069,10 +3989,10 @@
       "ISSUE_NUM": "#73347",
       "TITLE": "DISC: Should reporters get a first chance to `/take` their own issue?",
       "LABELS": "CI",
-      "UPDATED": "2026-12-28",
-      "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Clean & unclaimed",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Taken",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Open PR #73443",
       "URL": "https://github.com/pandas-dev/pandas/issues/73347"
     },
     {
@@ -4087,7 +4007,7 @@
       "LABELS": "",
       "UPDATED": "2026-12-28",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/12603"
     },
@@ -4117,9 +4037,9 @@
       "ISSUE_NUM": "#32874",
       "TITLE": "[Bug]: Autoscaling a logit axis raises OverflowError when a probability rounds to 1",
       "LABELS": "",
-      "UPDATED": "2026-12-28",
+      "UPDATED": "2027-01-02",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32900",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32874"
     },
@@ -4133,9 +4053,9 @@
       "ISSUE_NUM": "#12610",
       "TITLE": "[BUG] Inconsistent predict_proba and predict_quantiles in _DartsRegressionModelsAdapter",
       "LABELS": "",
-      "UPDATED": "2026-12-30",
+      "UPDATED": "2027-01-02",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/12610"
     },
@@ -4151,7 +4071,7 @@
       "LABELS": "",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/12596"
     },
@@ -4167,7 +4087,7 @@
       "LABELS": "help wanted, area/examples, area/mcp, type/docs",
       "UPDATED": "2027-01-01",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/mirabase/mirabase/issues/417"
     },
@@ -4183,8 +4103,8 @@
       "LABELS": "good first issue, help wanted, area/docs, area/mcp, type/docs",
       "UPDATED": "2026-12-31",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @deep28777 (1d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @deep28777 (2d ago)",
       "URL": "https://github.com/mirabase/mirabase/issues/358"
     },
     {
@@ -4199,7 +4119,7 @@
       "LABELS": "feature, help wanted, environment: slurm",
       "UPDATED": "2026-12-28",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/Lightning-AI/pytorch-lightning/issues/12369"
     },
@@ -4215,8 +4135,8 @@
       "LABELS": "good first issue, addition",
       "UPDATED": "2026-09-17",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Sagargupta16 106d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Sagargupta16 107d ago; no PR or activity since",
       "URL": "https://github.com/Sagargupta16/awesome-mcp-servers/issues/14"
     },
     {
@@ -4231,8 +4151,8 @@
       "LABELS": "help wanted, type/chore, area/frontend",
       "UPDATED": "2026-12-28",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @khushijain21 1017d ago; no PR (last comment 3d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @khushijain21 1018d ago; no PR (last comment 4d ago)",
       "URL": "https://github.com/grafana/grafana/issues/65513"
     },
     {
@@ -4247,7 +4167,7 @@
       "LABELS": "enhancement, help wanted",
       "UPDATED": "2026-03-04",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/Sagargupta16/awesome-mcp-servers/issues/15"
     },
@@ -4327,7 +4247,7 @@
       "LABELS": "good first issue, first-timers-only",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @ojonaslucena",
       "URL": "https://github.com/career-ops-hq/career-ops/issues/3408"
     },
@@ -4343,7 +4263,7 @@
       "LABELS": "good first issue, first-timers-only",
       "UPDATED": "2026-12-31",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @gautamggg53",
       "URL": "https://github.com/career-ops-hq/career-ops/issues/6430"
     },
@@ -4359,7 +4279,7 @@
       "LABELS": "bug, first-contribution, triage",
       "UPDATED": "2026-12-28",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12885",
       "URL": "https://github.com/meshtastic/firmware/issues/12847"
     },
@@ -4375,7 +4295,7 @@
       "LABELS": "bug, first-contribution, triage",
       "UPDATED": "2026-12-28",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/meshtastic/firmware/issues/12845"
     },
@@ -4391,7 +4311,7 @@
       "LABELS": "bug, help wanted, ai-friendly",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #3305",
       "URL": "https://github.com/graphistry/pygraphistry/issues/3299"
     },
@@ -4405,10 +4325,10 @@
       "ISSUE_NUM": "#402",
       "TITLE": "[feature] Grocery Quality Benchmark \u2014 \u044d\u0442\u0430\u043b\u043e\u043d\u043d\u044b\u0435 \u0441\u0446\u0435\u043d\u0430\u0440\u0438\u0438 \u0438 \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 quality gates",
       "LABELS": "enhancement",
-      "UPDATED": "2026-12-31",
-      "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Clean & unclaimed",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Closed",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Issue closed on GitHub",
       "URL": "https://github.com/Vladimir-Human/ru-marketplace-mcp/issues/402"
     },
     {
@@ -4423,7 +4343,7 @@
       "LABELS": "enhancement",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/Vladimir-Human/ru-marketplace-mcp/issues/408"
     },
@@ -4439,7 +4359,7 @@
       "LABELS": "enhancement, help wanted",
       "UPDATED": "2026-07-28",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/MartinDelophy/ai-video-editor/issues/54"
     },
@@ -4453,9 +4373,9 @@
       "ISSUE_NUM": "#52",
       "TITLE": "Research spike: improve browser-local AI SVG generation quality",
       "LABELS": "enhancement, help wanted",
-      "UPDATED": "2026-07-28",
+      "UPDATED": "2027-01-02",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/MartinDelophy/ai-video-editor/issues/52"
     },
@@ -4470,9 +4390,9 @@
       "TITLE": "Billing issue",
       "LABELS": "bug",
       "UPDATED": "2026-12-28",
-      "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Clean & unclaimed",
+      "STATUS": "Taken",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Open PR #2916",
       "URL": "https://github.com/Alishahryar1/free-claude-code/issues/2757"
     },
     {
@@ -4503,7 +4423,7 @@
       "LABELS": "Enhancement, ExtensionArray, Sorting",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/pandas-dev/pandas/issues/58182"
     },
@@ -4535,8 +4455,8 @@
       "LABELS": "Bug, Regression, IO JSON",
       "UPDATED": "2026-12-29",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @WillAyd 2495d ago; no PR (last comment 11d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @WillAyd 2496d ago; no PR (last comment 12d ago)",
       "URL": "https://github.com/pandas-dev/pandas/issues/31801"
     },
     {
@@ -4551,7 +4471,7 @@
       "LABELS": "bug, module:forecasting",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/6735"
     },
@@ -4567,7 +4487,7 @@
       "LABELS": "bug",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12639",
       "URL": "https://github.com/sktime/sktime/issues/12636"
     },
@@ -4583,7 +4503,7 @@
       "LABELS": "API design, enhancement, module:base-framework",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/5274"
     },
@@ -4599,7 +4519,7 @@
       "LABELS": "enhancement, module:base-framework",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/5519"
     },
@@ -4613,10 +4533,10 @@
       "ISSUE_NUM": "#73360",
       "TITLE": "CI: Nightly wheel builds are failing",
       "LABELS": "CI",
-      "UPDATED": "2027-01-01",
-      "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Clean & unclaimed",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Closed",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Issue closed on GitHub",
       "URL": "https://github.com/pandas-dev/pandas/issues/73360"
     },
     {
@@ -4631,7 +4551,7 @@
       "LABELS": "Performance, replace, Arrow",
       "UPDATED": "2027-01-01",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @lokeshgobi",
       "URL": "https://github.com/pandas-dev/pandas/issues/53711"
     },
@@ -4647,7 +4567,7 @@
       "LABELS": "",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #32899",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32884"
     },
@@ -4663,7 +4583,7 @@
       "LABELS": "module:forecasting",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/5682"
     },
@@ -4679,7 +4599,7 @@
       "LABELS": "Feature request, contributions-welcome",
       "UPDATED": "2026-12-31",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #52523",
       "URL": "https://github.com/huggingface/transformers/issues/39213"
     },
@@ -4695,8 +4615,8 @@
       "LABELS": "feature, help wanted, lightningcli, strategy: ddp",
       "UPDATED": "2026-12-29",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @stevenmanton 1428d ago; no PR (last comment 3d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @stevenmanton 1429d ago; no PR (last comment 4d ago)",
       "URL": "https://github.com/Lightning-AI/pytorch-lightning/issues/16489"
     },
     {
@@ -4711,7 +4631,7 @@
       "LABELS": "good first issue",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @bhagath-m",
       "URL": "https://github.com/apache/iceberg-go/issues/3059"
     },
@@ -4727,8 +4647,8 @@
       "LABELS": "good first issue",
       "UPDATED": "2026-12-29",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @bhagath-m (2d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @bhagath-m (3d ago)",
       "URL": "https://github.com/apache/iceberg-go/issues/3058"
     },
     {
@@ -4743,7 +4663,7 @@
       "LABELS": "enhancement, good first issue, tech migration",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/target/goalert/issues/2318"
     },
@@ -4775,7 +4695,7 @@
       "LABELS": "good first issue, false positive, contributions welcome",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/uber-go/nilaway/issues/343"
     },
@@ -4821,9 +4741,9 @@
       "ISSUE_NUM": "#1049",
       "TITLE": "Repeated text errors from ComfyUI or FreeVideo can be mistaken for a transport stream and shift saved frames",
       "LABELS": "help wanted",
-      "UPDATED": "2027-01-01",
+      "UPDATED": "2027-01-02",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/nexu-io/opentv/issues/1049"
     },
@@ -4838,9 +4758,9 @@
       "TITLE": "[Bug]: When typing text in message box with MUI interface, no text wrap",
       "LABELS": "bug, first-contribution, triage",
       "UPDATED": "2026-12-29",
-      "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Clean & unclaimed",
+      "STATUS": "Taken",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Open PR #533",
       "URL": "https://github.com/meshtastic/firmware/issues/12853"
     },
     {
@@ -4855,8 +4775,8 @@
       "LABELS": "feature, contributions welcome, area:backend",
       "UPDATED": "2026-12-29",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @fnchooft 820d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @fnchooft 821d ago; no PR or activity since",
       "URL": "https://github.com/livebook-dev/livebook/issues/2060"
     },
     {
@@ -4871,7 +4791,7 @@
       "LABELS": "bug, first-contribution, triage",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/meshtastic/firmware/issues/12849"
     },
@@ -4887,8 +4807,8 @@
       "LABELS": "Contributions Welcome, Feature/Change Description",
       "UPDATED": "2026-12-29",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @shigarg1 815d ago; no PR (last comment 3d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @shigarg1 816d ago; no PR (last comment 4d ago)",
       "URL": "https://github.com/apache/druid/issues/17284"
     },
     {
@@ -4903,7 +4823,7 @@
       "LABELS": "enhancement, from-app, indexed, tier: B",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/openbot-hub/openbot/issues/8933"
     },
@@ -4919,7 +4839,7 @@
       "LABELS": "enhancement, api, ready for work, P2",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/modelcontextprotocol/kotlin-sdk/issues/1226"
     },
@@ -4951,7 +4871,7 @@
       "LABELS": "Bug, Strings, IO Parquet, Upstream issue, Arrow",
       "UPDATED": "2026-12-29",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/pandas-dev/pandas/issues/57773"
     },
@@ -4967,7 +4887,7 @@
       "LABELS": "bug",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12661",
       "URL": "https://github.com/sktime/sktime/issues/12656"
     },
@@ -4983,7 +4903,7 @@
       "LABELS": "module:detection, enhancement",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/6781"
     },
@@ -4999,7 +4919,7 @@
       "LABELS": "bug, module:forecasting",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #12667",
       "URL": "https://github.com/sktime/sktime/issues/4598"
     },
@@ -5013,9 +4933,9 @@
       "ISSUE_NUM": "#73389",
       "TITLE": "CI: pandas-stubs tests fail against pandas nightly",
       "LABELS": "CI, Typing",
-      "UPDATED": "2027-01-01",
+      "UPDATED": "2027-01-02",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/pandas-dev/pandas/issues/73389"
     },
@@ -5031,7 +4951,7 @@
       "LABELS": "help wanted, kind/enhancement, priority/Pmaybe, component/agent",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/prometheus/prometheus/issues/9848"
     },
@@ -5079,7 +4999,7 @@
       "LABELS": "bug, good first issue, azure, P2, azure-parity",
       "UPDATED": "2026-12-31",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Assigned to @ifaizk5",
       "URL": "https://github.com/stackshy/cloudemu/issues/2210"
     },
@@ -5095,7 +5015,7 @@
       "LABELS": "bug, good first issue, azure, P3, azure-parity",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #2230",
       "URL": "https://github.com/stackshy/cloudemu/issues/2219"
     },
@@ -5111,7 +5031,7 @@
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36689"
     },
@@ -5125,9 +5045,9 @@
       "ISSUE_NUM": "#8752",
       "TITLE": "Ghostfolio magyarul",
       "LABELS": "enhancement, good first issue, help wanted",
-      "UPDATED": "2026-12-30",
+      "UPDATED": "2027-01-02",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/ghostfolio/ghostfolio/issues/8752"
     },
@@ -5143,7 +5063,7 @@
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36687"
     },
@@ -5175,7 +5095,7 @@
       "LABELS": "enhancement, help wanted",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/openspline/openspline/issues/16"
     },
@@ -5223,7 +5143,7 @@
       "LABELS": "enhancement, help wanted, phase-4, requires: macOS",
       "UPDATED": "2027-01-01",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #1655",
       "URL": "https://github.com/jo-duchan/tapflow/issues/202"
     },
@@ -5237,10 +5157,10 @@
       "ISSUE_NUM": "#41244",
       "TITLE": "[Bug]: Message sent in one tab comes back as a draft when another tab closes",
       "LABELS": "Up For Grabs, Help Wanted",
-      "UPDATED": "2026-12-30",
-      "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @jeffdeme 12d ago; no PR (last comment 2d ago)",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Taken",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Sahilxrajput (0d ago)",
       "URL": "https://github.com/mattermost/mattermost/issues/41244"
     },
     {
@@ -5255,7 +5175,7 @@
       "LABELS": "Up For Grabs, Help Wanted",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #41265",
       "URL": "https://github.com/mattermost/mattermost/issues/41239"
     },
@@ -5271,8 +5191,8 @@
       "LABELS": "enhancement, help wanted",
       "UPDATED": "2026-12-31",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @m-jay21 104d ago; no PR (last comment 1d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @m-jay21 105d ago; no PR (last comment 2d ago)",
       "URL": "https://github.com/beenuar/AiSOC/issues/356"
     },
     {
@@ -5317,10 +5237,10 @@
       "ISSUE_NUM": "#741",
       "TITLE": "Export Recovery HRV (RMSSD) alongside SDNN, daily and detailed",
       "LABELS": "enhancement, isobot:building",
-      "UPDATED": "2027-01-01",
+      "UPDATED": "2027-01-02",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @isolated-isobot 19d ago; no PR (last comment 2d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @isolated-isobot 20d ago; no PR (last comment 2d ago)",
       "URL": "https://github.com/isolated-tech/health-md/issues/741"
     },
     {
@@ -5335,7 +5255,7 @@
       "LABELS": "enhancement, area:tui, area:plugins",
       "UPDATED": "2026-12-30",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/anthropics/claude-code/issues/121603"
     },
@@ -5351,8 +5271,8 @@
       "LABELS": "enhancement",
       "UPDATED": "2026-12-30",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @kvoltmer 24d ago; no PR (last comment 2d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @kvoltmer 25d ago; no PR (last comment 2d ago)",
       "URL": "https://github.com/kvoltmer/Audionaut/issues/196"
     },
     {
@@ -5367,7 +5287,7 @@
       "LABELS": "bug",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #360",
       "URL": "https://github.com/py-pdf/pdfly/issues/359"
     },
@@ -5383,7 +5303,7 @@
       "LABELS": "enhancement",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/7277"
     },
@@ -5399,8 +5319,8 @@
       "LABELS": "implementing algorithms, module:transformations, enhancement",
       "UPDATED": "2026-12-31",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @oresthes 515d ago; no PR (last comment 1d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @oresthes 516d ago; no PR (last comment 2d ago)",
       "URL": "https://github.com/sktime/sktime/issues/8655"
     },
     {
@@ -5415,7 +5335,7 @@
       "LABELS": "",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/matplotlib/matplotlib/issues/32901"
     },
@@ -5431,7 +5351,7 @@
       "LABELS": "Maintenance",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/matplotlib/matplotlib/issues/28834"
     },
@@ -5447,8 +5367,8 @@
       "LABELS": "good first issue, module:tests, enhancement",
       "UPDATED": "2026-12-31",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Kushagra651 19d ago; no PR (last comment 1d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Kushagra651 20d ago; no PR (last comment 2d ago)",
       "URL": "https://github.com/sktime/sktime/issues/3032"
     },
     {
@@ -5463,8 +5383,8 @@
       "LABELS": "Enhancement, help wanted, module:linear_model",
       "UPDATED": "2026-12-24",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @thecodeworm 9d ago; no PR (last comment 8d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @thecodeworm 10d ago; no PR (last comment 9d ago)",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/6630"
     },
     {
@@ -5479,8 +5399,8 @@
       "LABELS": "Enhancement, help wanted, module:pipeline",
       "UPDATED": "2026-12-23",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @thecodeworm 9d ago; no PR (last comment 9d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @thecodeworm 10d ago; no PR (last comment 10d ago)",
       "URL": "https://github.com/scikit-learn/scikit-learn/issues/9008"
     },
     {
@@ -5495,8 +5415,8 @@
       "LABELS": "bug, doc, help wanted",
       "UPDATED": "2026-12-01",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @laasyapriya2007 31d ago; no PR or activity since",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @laasyapriya2007 32d ago; no PR or activity since",
       "URL": "https://github.com/open-telemetry/opentelemetry-python/issues/3747"
     },
     {
@@ -5511,7 +5431,7 @@
       "LABELS": "enhancement, good first issue, help wanted",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/redhat-et/ripwire/issues/1121"
     },
@@ -5526,9 +5446,9 @@
       "TITLE": "[Bug]: Allow NVIDIADriver creation independently of driver-CR activation",
       "LABELS": "good first issue, area/validator, ready, priority/P2",
       "UPDATED": "2027-01-01",
-      "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Assigned to @kundan121",
+      "STATUS": "Closed",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Issue closed on GitHub",
       "URL": "https://github.com/NVIDIA/aicr/issues/3263"
     },
     {
@@ -5541,10 +5461,10 @@
       "ISSUE_NUM": "#3536",
       "TITLE": "docs(bundle): consume OCI bundles with Flux and Argo CD",
       "LABELS": "good first issue, area/bundler, ready, priority/P2",
-      "UPDATED": "2026-12-31",
-      "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Clean & unclaimed",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Taken",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Assigned to @abhinandanjoshii",
       "URL": "https://github.com/NVIDIA/aicr/issues/3536"
     },
     {
@@ -5607,7 +5527,7 @@
       "LABELS": "help wanted, contribution welcome, documentation",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/buefy/buefy/issues/4674"
     },
@@ -5623,7 +5543,7 @@
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36750"
     },
@@ -5639,7 +5559,7 @@
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36735"
     },
@@ -5655,7 +5575,7 @@
       "LABELS": "enhancement, good first issue, help wanted",
       "UPDATED": "2026-12-30",
       "STATUS": "Taken",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Open PR #1232",
       "URL": "https://github.com/redhat-et/ripwire/issues/488"
     },
@@ -5671,8 +5591,8 @@
       "LABELS": "feature, good first issue, accepted",
       "UPDATED": "2026-12-14",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @Sudarsh1010 99d ago; no PR (last comment 18d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @Sudarsh1010 100d ago; no PR (last comment 19d ago)",
       "URL": "https://github.com/hatchet-dev/hatchet/issues/4943"
     },
     {
@@ -5687,7 +5607,7 @@
       "LABELS": "help wanted, good first issue",
       "UPDATED": "2026-12-05",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/ruvnet/ruflo/issues/4775"
     },
@@ -5719,7 +5639,7 @@
       "LABELS": "help wanted, path, claimed, track:v",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/occupysaas/salescompel/issues/189"
     },
@@ -5733,9 +5653,9 @@
       "ISSUE_NUM": "#1537",
       "TITLE": "Feature requests - for discussion",
       "LABELS": "help wanted, epic",
-      "UPDATED": "2026-12-31",
+      "UPDATED": "2027-01-02",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/OpenBeta/open-tacos/issues/1537"
     },
@@ -5751,7 +5671,7 @@
       "LABELS": "enhancement, help wanted",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/scalpelpoe/scalpel/issues/792"
     },
@@ -5767,7 +5687,7 @@
       "LABELS": "enhancement, help wanted",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/THU-MAIC/OpenMAIC/issues/1014"
     },
@@ -5783,7 +5703,7 @@
       "LABELS": "help wanted",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/buefy/buefy/issues/4804"
     },
@@ -5799,7 +5719,7 @@
       "LABELS": "bug, first-contribution, triage",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/meshtastic/firmware/issues/12880"
     },
@@ -5813,10 +5733,10 @@
       "ISSUE_NUM": "#12879",
       "TITLE": "[Bug]: Seeed MeshTracker X1 & T1000-E leave power-enable GPIOs HIGH (and nRF52 I2C pull-ups active) in System OFF",
       "LABELS": "first-contribution",
-      "UPDATED": "2026-12-31",
-      "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Clean & unclaimed",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Taken",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @supritborkar16 (0d ago)",
       "URL": "https://github.com/meshtastic/firmware/issues/12879"
     },
     {
@@ -5831,7 +5751,7 @@
       "LABELS": "bug, contributions welcome, Windows",
       "UPDATED": "2026-12-31",
       "STATUS": "Available",
-      "LAST_CHECKED": "2027-01-01",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/kando-menu/kando/issues/1687"
     },
@@ -5847,8 +5767,8 @@
       "LABELS": "bug, module:forecasting",
       "UPDATED": "2027-01-01",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @fkiraly 1277d ago; no PR (last comment 0d ago)",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @fkiraly 1278d ago; no PR (last comment 0d ago)",
       "URL": "https://github.com/sktime/sktime/issues/4776"
     },
     {
@@ -5862,8 +5782,8 @@
       "TITLE": "[BUG] make_reduction returns NaN on specific time series when using pooling = \"local\"'",
       "LABELS": "bug, module:forecasting",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/sktime/sktime/issues/6086"
     },
@@ -5878,8 +5798,8 @@
       "TITLE": "[es] localize content/en/docs/tasks/run-application/run-single-instance-stateful-application.md to Spanish",
       "LABELS": "language/es, triage/accepted, area/localization",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/kubernetes/website/issues/60071"
     },
@@ -5894,8 +5814,8 @@
       "TITLE": "[es] localize content/en/docs/contribute/style/content-organization.md to Spanish",
       "LABELS": "language/es, triage/accepted, area/localization",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/kubernetes/website/issues/60072"
     },
@@ -5910,8 +5830,8 @@
       "TITLE": "Multi-session collaboration: named peer sessions with a shared dead drop and resource locks (instead of forks)",
       "LABELS": "enhancement, platform:linux, area:agents",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/anthropics/claude-code/issues/114157"
     },
@@ -5926,8 +5846,8 @@
       "TITLE": "Preview alerts in expression browser",
       "LABELS": "help wanted, kind/enhancement, component/ui, priority/P3",
       "UPDATED": "2026-12-31",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/prometheus/prometheus/issues/1220"
     },
@@ -5942,8 +5862,8 @@
       "TITLE": "[good first issue, hacktoberfest] \ud83c\udf8d Add new Example Sentence 1020 (good-first-issue)",
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36853"
     },
@@ -5958,8 +5878,8 @@
       "TITLE": "[good first issue, hacktoberfest] \u26e9\ufe0f Add new False Friend Pair 955 (good-first-issue)",
       "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/lingdojo/kana-dojo/issues/36848"
     },
@@ -5974,8 +5894,8 @@
       "TITLE": "\ud83d\udca1 Give users the option to treat \"Inbox\" as a location where all tasks can be seen",
       "LABELS": "help wanted, community feedback wanted",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/super-productivity/super-productivity/issues/6717"
     },
@@ -5990,8 +5910,8 @@
       "TITLE": "\ud83d\udca1 Sync with native calendar app.",
       "LABELS": "help wanted",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/super-productivity/super-productivity/issues/7400"
     },
@@ -6006,9 +5926,9 @@
       "TITLE": "Points `current_size` slider truncates fractional values to integer",
       "LABELS": "first-contribution",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Clean & unclaimed",
+      "STATUS": "Taken",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @aryanxk02 (0d ago)",
       "URL": "https://github.com/napari/napari/issues/10063"
     },
     {
@@ -6022,8 +5942,8 @@
       "TITLE": "[Bug]: AHT20 misdetected as FocalTech touch on XIAO ESP32-S3, no humidity (2.8.4.f14ced3)",
       "LABELS": "bug, first-contribution, triage",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/meshtastic/firmware/issues/12886"
     },
@@ -6038,8 +5958,8 @@
       "TITLE": "Selected \"Trace Categories\" don't match the timeline streams enabled by the VM",
       "LABELS": "devtools-performance-screen, P2, contributions welcome",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/flutter/devtools/issues/6154"
     },
@@ -6054,8 +5974,8 @@
       "TITLE": "Cross-Session Agent Coordination",
       "LABELS": "enhancement, app, subagent, session",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/openai/codex/issues/67642"
     },
@@ -6070,8 +5990,8 @@
       "TITLE": "[FEATURE] Desktop: coordinate heavy local work across concurrent sessions instead of letting every session build at once",
       "LABELS": "enhancement, platform:macos, area:agents, area:desktop",
       "UPDATED": "2027-01-01",
-      "STATUS": "New",
-      "LAST_CHECKED": "2027-01-01",
+      "STATUS": "Available",
+      "LAST_CHECKED": "2027-01-02",
       "NOTES": "Clean & unclaimed",
       "URL": "https://github.com/anthropics/claude-code/issues/101193"
     },
@@ -6085,11 +6005,475 @@
       "ISSUE_NUM": "#21",
       "TITLE": "performance issue",
       "LABELS": "bug",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Takeover Candidate",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @dpranke 3312d ago; no PR (last comment 0d ago)",
+      "URL": "https://github.com/dpranke/pyjson5/issues/21"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "pandas-dev/pandas",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "AI/ML: Core ML & Data",
+      "SCORE": 140,
+      "ISSUE_NUM": "#55110",
+      "TITLE": "BUG: Subplot data is lost when sharex=True and latter DatetimeIndex has higher frequency",
+      "LABELS": "Bug, Visualization",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/pandas-dev/pandas/issues/55110"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "pandas-dev/pandas",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "AI/ML: Core ML & Data",
+      "SCORE": 140,
+      "ISSUE_NUM": "#55559",
+      "TITLE": "BUG: pd.json_normalize outputs meta argument as list",
+      "LABELS": "Bug, IO JSON",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/pandas-dev/pandas/issues/55559"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "pandas-dev/pandas",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "AI/ML: Core ML & Data",
+      "SCORE": 140,
+      "ISSUE_NUM": "#71371",
+      "TITLE": "BUG: tz-aware Timestamp with a year outside 1-9999 is stored as year 1970 or 1972 in Series/DatetimeIndex",
+      "LABELS": "Bug, Datetime, Timestamp",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/pandas-dev/pandas/issues/71371"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "pandas-dev/pandas",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "AI/ML: Core ML & Data",
+      "SCORE": 140,
+      "ISSUE_NUM": "#30866",
+      "TITLE": "set_index with multiindex silently converts None to NaN",
+      "LABELS": "Bug, Missing-data, Reshaping, Closing Candidate",
+      "UPDATED": "2027-01-01",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/pandas-dev/pandas/issues/30866"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "pandas-dev/pandas",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "AI/ML: Core ML & Data",
+      "SCORE": 140,
+      "ISSUE_NUM": "#34825",
+      "TITLE": "BUG: pd.concat(..., copy=False) still causes copy on block consolidation.",
+      "LABELS": "Bug, Reshaping, Closing Candidate",
       "UPDATED": "2027-01-01",
       "STATUS": "Takeover Candidate",
-      "LAST_CHECKED": "2027-01-01",
-      "NOTES": "Claimed by @dpranke 3311d ago; no PR (last comment 0d ago)",
-      "URL": "https://github.com/dpranke/pyjson5/issues/21"
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @TomAugspurger 2390d ago; no PR (last comment 0d ago)",
+      "URL": "https://github.com/pandas-dev/pandas/issues/34825"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "pandas-dev/pandas",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "AI/ML: Core ML & Data",
+      "SCORE": 140,
+      "ISSUE_NUM": "#27931",
+      "TITLE": "xtick label have wrong position.",
+      "LABELS": "Bug, Visualization, Closing Candidate",
+      "UPDATED": "2027-01-01",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/pandas-dev/pandas/issues/27931"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "pandas-dev/pandas",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "AI/ML: Core ML & Data",
+      "SCORE": 95,
+      "ISSUE_NUM": "#60218",
+      "TITLE": " ERR: consistent error messages for unsupported setitem values",
+      "LABELS": "Indexing, Error Reporting, API - Consistency, Closing Candidate",
+      "UPDATED": "2027-01-01",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/pandas-dev/pandas/issues/60218"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "pandas-dev/pandas",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "AI/ML: Core ML & Data",
+      "SCORE": 95,
+      "ISSUE_NUM": "#46944",
+      "TITLE": "CLN/DOC: _selected_obj vs _obj_with_exclusions",
+      "LABELS": "Groupby, Clean",
+      "UPDATED": "2027-01-01",
+      "STATUS": "Takeover Candidate",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @jbrockmendel 1431d ago; no PR (last comment 0d ago)",
+      "URL": "https://github.com/pandas-dev/pandas/issues/46944"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "sktime/sktime",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "AI/ML: Agents & LLM",
+      "SCORE": 85,
+      "ISSUE_NUM": "#12743",
+      "TITLE": "[ENH] Improve Recursive Fitted-Parameter Retrieval and Component Inspection for Meta-Estimators",
+      "LABELS": "",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/sktime/sktime/issues/12743"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "matplotlib/matplotlib",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "General OSS",
+      "SCORE": 80,
+      "ISSUE_NUM": "#32949",
+      "TITLE": "[Bug]: Grouped_bar( ) raises a bare StopIteration for empty heights",
+      "LABELS": "",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/matplotlib/matplotlib/issues/32949"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "matplotlib/matplotlib",
+      "LANGUAGE": "Python",
+      "MODE": "LEVEL-UP (Familiar Repo)",
+      "TRACK": "General OSS",
+      "SCORE": 80,
+      "ISSUE_NUM": "#32940",
+      "TITLE": "[Bug]: Axes.bar() with 'none' inside a color/edgecolor list and alpha renders 'none' as black instead of transparent",
+      "LABELS": "",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/matplotlib/matplotlib/issues/32940"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "secfoo-com/secfoo",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "AI/ML: Agents & LLM",
+      "SCORE": 115,
+      "ISSUE_NUM": "#483",
+      "TITLE": "Tracking: attack simulation \u2014 agents try to reproduce Secfoo's findings against your own app, locally",
+      "LABELS": "enhancement, help wanted, hackathon, tracking",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/secfoo-com/secfoo/issues/483"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "TargetZero1/paperbat",
+      "LANGUAGE": "Rust",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#44",
+      "TITLE": "Feature Roadmap: Closing the Gap with Commercial PDF Editors",
+      "LABELS": "enhancement, help wanted, good first issue",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/TargetZero1/paperbat/issues/44"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "KalarisLabs/research-agent-skills",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#2401",
+      "TITLE": "`research-ideation`: Review the prompts and add a trap",
+      "LABELS": "good first issue, help wanted, evals",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/KalarisLabs/research-agent-skills/issues/2401"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "KalarisLabs/research-agent-skills",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#2400",
+      "TITLE": "`literature-review`: Add two tasks with checkable answers",
+      "LABELS": "good first issue, benchmark, evals",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/KalarisLabs/research-agent-skills/issues/2400"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "Donglai-Wang/scholar-board",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#10",
+      "TITLE": "Test the order of credit rules and the last period of a day",
+      "LABELS": "good first issue",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/Donglai-Wang/scholar-board/issues/10"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "lingdojo/kana-dojo",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#36910",
+      "TITLE": "[good first issue, hacktoberfest] \ud83c\udf91 Add new Community Note Line #54 (good-first-issue)",
+      "LABELS": "documentation, help wanted, good first issue, hacktoberfest, community",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/lingdojo/kana-dojo/issues/36910"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "lingdojo/kana-dojo",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#36908",
+      "TITLE": "[good first issue, hacktoberfest] \ud83c\udf0b Add new Learner Mistake 237 (good-first-issue)",
+      "LABELS": "help wanted, good first issue, hacktoberfest, community, low hanging fruit",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/lingdojo/kana-dojo/issues/36908"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "uber-go/nilaway",
+      "LANGUAGE": "Go",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 100,
+      "ISSUE_NUM": "#166",
+      "TITLE": "NilAway does not handle explicit type conversions (false negative)",
+      "LABELS": "good first issue, false negative, contributions welcome",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Takeover Candidate",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @nickita-khylkouski 339d ago; no PR (last comment 0d ago)",
+      "URL": "https://github.com/uber-go/nilaway/issues/166"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "repowise-dev/repowise",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 90,
+      "ISSUE_NUM": "#7508",
+      "TITLE": "[Bug] Swift function signatures leave out every parameter",
+      "LABELS": "bug, help wanted",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/repowise-dev/repowise/issues/7508"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "secfoo-com/secfoo",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 90,
+      "ISSUE_NUM": "#492",
+      "TITLE": "Attack simulation (later phase): attack your own AI features with prompt injection",
+      "LABELS": "enhancement, help wanted, hackathon, difficulty: hard",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/secfoo-com/secfoo/issues/492"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "Donglai-Wang/scholar-board",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 90,
+      "ISSUE_NUM": "#11",
+      "TITLE": "Try the Docker setup on a Linux server",
+      "LABELS": "help wanted",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/Donglai-Wang/scholar-board/issues/11"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "webstudio-is/webstudio",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 90,
+      "ISSUE_NUM": "#1714",
+      "TITLE": "Add contextual notes to components, elements, and CSS properties",
+      "LABELS": "complexity:low, help wanted, type:question, area:components, prio:2",
+      "UPDATED": "2027-01-02",
+      "STATUS": "Takeover Candidate",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Claimed by @cliffmac19 157d ago; no PR (last comment 92d ago)",
+      "URL": "https://github.com/webstudio-is/webstudio/issues/1714"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "ONEARMY/community-platform",
+      "LANGUAGE": "TypeScript",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 90,
+      "ISSUE_NUM": "#5333",
+      "TITLE": "[UI migration] Remove theme-ui from Library",
+      "LABELS": "Help wanted, Difficulty: Medium, UI Migration",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/ONEARMY/community-platform/issues/5333"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "meshtastic/firmware",
+      "LANGUAGE": "C++",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 90,
+      "ISSUE_NUM": "#12912",
+      "TITLE": "[Bug]: fw 2.8.4 beta can't connect over bluetooth",
+      "LABELS": "bug, first-contribution, triage",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/meshtastic/firmware/issues/12912"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "new-usemame/Calibre-Web-NextGen",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#3495",
+      "TITLE": "What's missing from a series, and requesting it",
+      "LABELS": "enhancement, ladder:2-virtual-libraries, needs-goal-run",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/new-usemame/Calibre-Web-NextGen/issues/3495"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "grapedjuice/aeri",
+      "LANGUAGE": "Rust",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#637",
+      "TITLE": "Feature Request: Local REST API for external playback control",
+      "LABELS": "enhancement",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/grapedjuice/aeri/issues/637"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "cogwheel0/conduit",
+      "LANGUAGE": "Dart",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#4044",
+      "TITLE": "[FEAT] Show a tool's icon from Open WebUI in Conduit's tools list",
+      "LABELS": "enhancement",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/cogwheel0/conduit/issues/4044"
+    },
+    {
+      "DATE_FOUND": "2027-01-02",
+      "REPO": "ffunes/Omnibattery",
+      "LANGUAGE": "Python",
+      "MODE": "DISCOVERY (New Project)",
+      "TRACK": "General OSS",
+      "SCORE": 60,
+      "ISSUE_NUM": "#1173",
+      "TITLE": "[BUG] Zonneplan Nexus (Solis): measured round-trip efficiency is DC-side and excludes inverter losses",
+      "LABELS": "bug",
+      "UPDATED": "2027-01-02",
+      "STATUS": "New",
+      "LAST_CHECKED": "2027-01-02",
+      "NOTES": "Clean & unclaimed",
+      "URL": "https://github.com/ffunes/Omnibattery/issues/1173"
     }
   ]
 }
